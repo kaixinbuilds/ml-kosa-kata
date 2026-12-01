@@ -14,6 +14,7 @@
   --g1:#f0a76a;--g2:#7fb3e6;--g3:#4fb08b;--hml:#b3a8f5;
 }}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--f-b)}
 a{color:var(--acc)}
