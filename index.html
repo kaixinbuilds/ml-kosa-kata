@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumbung Kata · Katalog Kosa Kata BM</title>
+<meta name="description" content="Katalog kosa kata dan peribahasa Bahasa Melayu Menengah 1 hingga 4 (G1, G2, G3, HML), mengikut unit dan bahagian Panduan Guru JATi, Sukatan Pelajaran 2021. Bukit View Secondary School.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%231d7457'/%3E%3Cpath d='M9 29V16l11-7 11 7v13z' fill='%23fff'/%3E%3Crect x='17' y='20' width='6' height='9' fill='%231d7457'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Langkau ke kandungan</a>
+<header class="top">
+  <div class="inner top-row">
+    <a class="brand" href="./" aria-label="Lumbung Kata, laman utama">
+      <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><rect width="40" height="40" rx="8" fill="var(--acc)"/><path d="M9 29V16l11-7 11 7v13z" fill="var(--paper)"/><rect x="17" y="20" width="6" height="9" fill="var(--acc)"/></svg>
+      <span><b>Lumbung Kata</b><small>Katalog kosa kata BM · Menengah 1–4 · Sukatan 2021</small></span>
+    </a>
+    <nav class="tabs" aria-label="Paparan">
+      <a href="#unit" data-view="unit">Ikut Unit</a>
+      <a href="#indeks" data-view="indeks">Indeks A–Z</a>
+      <a href="#tentang" data-view="tentang">Tentang</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="inner">
+  <section class="controls" id="controls" aria-label="Cari dan tapis">
+    <label class="search"><span class="sr">Cari kata</span>
+      <input type="search" id="q" placeholder="Cari kata atau peribahasa…" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="filters">
+      <div class="chips" id="fKursus" role="group" aria-label="Kursus"></div>
+      <div class="chips" id="fLevel" role="group" aria-label="Menengah"></div>
+      <div class="chips" id="fJenis" role="group" aria-label="Jenis"></div>
+    </div>
+    <div class="summary"><span id="count" aria-live="polite"></span>
+      <span class="actions"><button class="link" id="csvBtn" type="button">Muat turun CSV</button><button class="link" id="printBtn" type="button">Cetak</button></span>
+    </div>
+  </section>
+
+  <p class="loading" id="loading">Memuatkan katalog…</p>
+  <section id="view-unit" class="view" hidden></section>
+  <section id="view-indeks" class="view" hidden></section>
+
+  <section id="view-tentang" class="view prose" hidden>
+    <h1>Tentang katalog ini</h1>
+    <p>Lumbung Kata mencatat <b>kosa kata dan peribahasa yang diajarkan</b> dalam setiap kursus Bahasa Melayu (G1, G2, G3 dan HML), dari Menengah 1 hingga 4, mengikut unit dan bahagian dalam pakej JATi.</p>
+    <div id="totals"></div>
+    <h2>Susunan</h2>
+    <p>Kursus → Menengah → Unit → Bahagian (Pembuka Bicara, Bahagian 1–3) → kata. Setiap bahagian menunjukkan halaman Buku Teks dan fokus Mahir Bahasa (jika ada). Susunan ini mengikut <a href="https://btvssclunit.github.io/VocabSummit/">词山学海 · Vocab Summit</a> Unit Bahasa Cina. Setiap kata mempunyai nombor tetap (contoh <code>ML-HML-0001</code>) yang kekal walaupun katalog dikemas kini.</p>
+    <h2>Sumber</h2>
+    <p>Kotak <b>Kosa Kata</b> dan <b>Peribahasa</b> dalam Panduan Guru JATi (CPDD, Sukatan Pelajaran 2021). Setiap kata merujuk baris dalam salinan Markdown panduan guru tersebut. Kata dicatat seperti dalam panduan, termasuk ejaan asalnya.</p>
+    <h2>Had</h2>
+    <ul>
+      <li>Kata diekstrak secara automatik. Sesetengah tajuk bahagian mungkin terpotong, dan beberapa kotak mungkin terlepas.</li>
+      <li>Kata yang unit atau bahagiannya tidak dapat dikenal pasti diletakkan di bawah <span class="tag">Tidak berlabel</span>.</li>
+      <li>Menengah 4: panduan guru hanya meliputi Unit 1–3.</li>
+      <li>Belum termasuk senarai kata buatan sekolah (lembaran kerja, kertas WA/EOY).</li>
+    </ul>
+    <p class="muted small">Bukit View Secondary School, Jabatan Bahasa Ibunda. Lihat juga <a href="https://kaixinbuilds.github.io/sec-mtl-roadmap/">MTL Curriculum Roadmap</a>.</p>
+  </section>
+</main>
+
+<dialog id="wordDlg" aria-labelledby="dlgTitle">
+  <form method="dialog"><button class="close" aria-label="Tutup">×</button></form>
+  <div id="dlgBody"></div>
+</dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

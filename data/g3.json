@@ -1,0 +1,4766 @@
+{
+ "meta": {
+  "course": "G3",
+  "courseName": "Bahasa Melayu G3 (Ekspres)",
+  "source": "CPDD Panduan Guru JATi (Sukatan Pelajaran 2021), kotak Kosa Kata dan Peribahasa",
+  "generated": "2026-12-01",
+  "wordCount": 649,
+  "schemaVersion": 1
+ },
+ "levels": [
+  {
+   "level": "Menengah 1",
+   "units": [
+    {
+     "unit": "Unit 1",
+     "buku": "1A",
+     "tajuk": "Perlu atau Mahu?",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "2–3",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0001",
+         "w": "perubahan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 789"
+        },
+        {
+         "id": "ML-G3-0002",
+         "w": "evolusi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 789"
+        },
+        {
+         "id": "ML-G3-0003",
+         "w": "gaya",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 789"
+        },
+        {
+         "id": "ML-G3-0004",
+         "w": "corak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 789"
+        },
+        {
+         "id": "ML-G3-0005",
+         "w": "fesyen",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 789"
+        },
+        {
+         "id": "ML-G3-0006",
+         "w": "penampilan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 789"
+        },
+        {
+         "id": "ML-G3-0007",
+         "w": "persamaan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 789"
+        },
+        {
+         "id": "ML-G3-0008",
+         "w": "perbezaan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 789"
+        },
+        {
+         "id": "ML-G3-0009",
+         "w": "berbanding",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 789"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Fikir Dahulu",
+       "hlm": "4–10",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0010",
+         "w": "peragaan tetingkap",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0011",
+         "w": "jenama",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0012",
+         "w": "tahan lasak",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0013",
+         "w": "melecet",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0014",
+         "w": "ligat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0015",
+         "w": "utuh",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0016",
+         "w": "menjamin",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0017",
+         "w": "berbaloi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0018",
+         "w": "hantaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0019",
+         "w": "tular",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        },
+        {
+         "id": "ML-G3-0020",
+         "w": "kilang peras tenaga",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 955"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Ada Cara Lain",
+       "hlm": "11–13",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0021",
+         "w": "alah membeli menang memakai",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1181"
+        },
+        {
+         "id": "ML-G3-0022",
+         "w": "ukur baju di badan sendiri",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1181"
+        },
+        {
+         "id": "ML-G3-0023",
+         "w": "cita rasa",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1194"
+        },
+        {
+         "id": "ML-G3-0024",
+         "w": "pempengaruh",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1194"
+        },
+        {
+         "id": "ML-G3-0025",
+         "w": "meneroka",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1194"
+        },
+        {
+         "id": "ML-G3-0026",
+         "w": "menyerlah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1194"
+        },
+        {
+         "id": "ML-G3-0027",
+         "w": "mesra alam",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1194"
+        },
+        {
+         "id": "ML-G3-0028",
+         "w": "pencetus trend",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1194"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Cantik!",
+       "hlm": "14–16",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0029",
+         "w": "nekad",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1459"
+        },
+        {
+         "id": "ML-G3-0030",
+         "w": "semena-mena",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1459"
+        },
+        {
+         "id": "ML-G3-0031",
+         "w": "sasa",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1459"
+        },
+        {
+         "id": "ML-G3-0032",
+         "w": "terpukul",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1459"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 2",
+     "buku": "1A",
+     "tajuk": "Kita Perlu Sensitif",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "2–3",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0033",
+         "w": "Memes",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1881"
+        },
+        {
+         "id": "ML-G3-0034",
+         "w": "reaksi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1881"
+        },
+        {
+         "id": "ML-G3-0035",
+         "w": "hantaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1881"
+        },
+        {
+         "id": "ML-G3-0036",
+         "w": "tag",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1881"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Betulkah Ini Gurauan",
+       "hlm": "20–22",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0037",
+         "w": "Ruang sembang",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1997"
+        },
+        {
+         "id": "ML-G3-0038",
+         "w": "mencemuh",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 1997"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Awak Okey",
+       "hlm": "23–27",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0039",
+         "w": "Cakap siang pandang-pandang, cakap malam dengar-dengar",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2156"
+        },
+        {
+         "id": "ML-G3-0040",
+         "w": "Buang yang keruh, ambil yang jernih",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2156"
+        },
+        {
+         "id": "ML-G3-0041",
+         "w": "Berat mata memandang, berat lagi bahu memikul",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2156"
+        },
+        {
+         "id": "ML-G3-0042",
+         "w": "Emoji",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2169"
+        },
+        {
+         "id": "ML-G3-0043",
+         "w": "perangsang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2169"
+        },
+        {
+         "id": "ML-G3-0044",
+         "w": "sokongan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2169"
+        },
+        {
+         "id": "ML-G3-0045",
+         "w": "harapan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2169"
+        },
+        {
+         "id": "ML-G3-0046",
+         "w": "bersimpati",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2169"
+        },
+        {
+         "id": "ML-G3-0047",
+         "w": "emosi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2169"
+        },
+        {
+         "id": "ML-G3-0048",
+         "w": "murung",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2169"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Saya Boleh!",
+       "hlm": "28–30",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0049",
+         "w": "Sensitif",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2353"
+        },
+        {
+         "id": "ML-G3-0050",
+         "w": "diagihkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2353"
+        },
+        {
+         "id": "ML-G3-0051",
+         "w": "terpacul",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2353"
+        },
+        {
+         "id": "ML-G3-0052",
+         "w": "ditafsir",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2353"
+        },
+        {
+         "id": "ML-G3-0053",
+         "w": "tempias",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2353"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 3",
+     "buku": "1A",
+     "tajuk": "Jika Tidak Dipecahkan Ruyung",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "32–34",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0054",
+         "w": "berbahaya",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2909"
+        },
+        {
+         "id": "ML-G3-0055",
+         "w": "menarik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2909"
+        },
+        {
+         "id": "ML-G3-0056",
+         "w": "luar biasa",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2909"
+        },
+        {
+         "id": "ML-G3-0057",
+         "w": "minat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2909"
+        },
+        {
+         "id": "ML-G3-0058",
+         "w": "tidak sesuai",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2909"
+        },
+        {
+         "id": "ML-G3-0059",
+         "w": "keinginan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2909"
+        },
+        {
+         "id": "ML-G3-0060",
+         "w": "keselamatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2909"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Belum Cuba Belum Tahu!",
+       "hlm": "35–38",
+       "mahir_bahasa": "• Kata Bantu Aspek Masa",
+       "words": [
+        {
+         "id": "ML-G3-0061",
+         "w": "gogal",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2995"
+        },
+        {
+         "id": "ML-G3-0062",
+         "w": "simulator penerbangan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2995"
+        },
+        {
+         "id": "ML-G3-0063",
+         "w": "kokpit",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2995"
+        },
+        {
+         "id": "ML-G3-0064",
+         "w": "model",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2995"
+        },
+        {
+         "id": "ML-G3-0065",
+         "w": "aerodinamik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2995"
+        },
+        {
+         "id": "ML-G3-0066",
+         "w": "wau",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2995"
+        },
+        {
+         "id": "ML-G3-0067",
+         "w": "giat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2995"
+        },
+        {
+         "id": "ML-G3-0068",
+         "w": "dron",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2995"
+        },
+        {
+         "id": "ML-G3-0069",
+         "w": "inovasi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 2995"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Bingkas Tangkas",
+       "hlm": "39–41",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0070",
+         "w": "Cabaran-cabaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0071",
+         "w": "hilang pertimbangan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0072",
+         "w": "membatu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0073",
+         "w": "tindakan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0074",
+         "w": "tingkah laku",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3120"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Genggam Bara Api ...",
+       "hlm": "42–46",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0075",
+         "w": "alah bisa tegal biasa",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3284"
+        },
+        {
+         "id": "ML-G3-0076",
+         "w": "genggam bara api biar sampai jadi arang",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3284"
+        },
+        {
+         "id": "ML-G3-0077",
+         "w": "jika tidak dipecahkan ruyung, manakan boleh dapat sagunya",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3284"
+        },
+        {
+         "id": "ML-G3-0078",
+         "w": "Sasaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3298"
+        },
+        {
+         "id": "ML-G3-0079",
+         "w": "proaktif",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3298"
+        },
+        {
+         "id": "ML-G3-0080",
+         "w": "lentok",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3298"
+        },
+        {
+         "id": "ML-G3-0081",
+         "w": "tertumpu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3298"
+        },
+        {
+         "id": "ML-G3-0082",
+         "w": "wajibkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3298"
+        },
+        {
+         "id": "ML-G3-0083",
+         "w": "lesu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3298"
+        },
+        {
+         "id": "ML-G3-0084",
+         "w": "terbeban",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3298"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 4",
+     "buku": "1A",
+     "tajuk": "Inspirasi",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "48–49",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0085",
+         "w": "Persembahan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3734"
+        },
+        {
+         "id": "ML-G3-0086",
+         "w": "penyanyi di jalanan(busker)",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3734"
+        },
+        {
+         "id": "ML-G3-0087",
+         "w": "seniman di jalanan(street performer)",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3734"
+        },
+        {
+         "id": "ML-G3-0088",
+         "w": "perasaan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3734"
+        },
+        {
+         "id": "ML-G3-0089",
+         "w": "emosi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3734"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Aku Ada Pilihan",
+       "hlm": "50–52",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0090",
+         "w": "rancak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3834"
+        },
+        {
+         "id": "ML-G3-0091",
+         "w": "melodi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3834"
+        },
+        {
+         "id": "ML-G3-0092",
+         "w": "rentak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3834"
+        },
+        {
+         "id": "ML-G3-0093",
+         "w": "senarai lagu",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3834"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Muzik Membentukku",
+       "hlm": "53–58",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0094",
+         "w": "tak lekang dek panas, tak lapuk dek hujan",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3972"
+        },
+        {
+         "id": "ML-G3-0095",
+         "w": "rosak badan kerana penyakit, rosak bangsa kerana laku",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3972"
+        },
+        {
+         "id": "ML-G3-0096",
+         "w": "bagai menelan mestika embun",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3972"
+        },
+        {
+         "id": "ML-G3-0097",
+         "w": "mudah alih",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0098",
+         "w": "teruja",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0099",
+         "w": "memberangsangkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0100",
+         "w": "strim lagu",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0101",
+         "w": "malar segar",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0102",
+         "w": "tahan lasak",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0103",
+         "w": "kepalang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0104",
+         "w": "curi tulang",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0105",
+         "w": "serlahkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0106",
+         "w": "lekang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        },
+        {
+         "id": "ML-G3-0107",
+         "w": "lapuk",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 3987"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Ilhamku",
+       "hlm": "59–61",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0108",
+         "w": "Beatbox",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 4200"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Tidak berlabel",
+     "buku": "1A",
+     "tajuk": null,
+     "components": [
+      {
+       "component": "Tidak berlabel",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0109",
+         "w": "Cakap siang",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 1A Ekspres 180621, baris 654"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 5",
+     "buku": "1B",
+     "tajuk": "Senyum, Salam, Sapa dan Santun",
+     "components": [
+      {
+       "component": "Tidak berlabel",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0110",
+         "w": "Terlajak perahu boleh diundur, terlajak kata buruk padahnya",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 638"
+        },
+        {
+         "id": "ML-G3-0111",
+         "w": "Jaga hati",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 638"
+        },
+        {
+         "id": "ML-G3-0112",
+         "w": "Dari telaga yang",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 638"
+        }
+       ]
+      },
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "2–3",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0113",
+         "w": "ragam",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 764"
+        },
+        {
+         "id": "ML-G3-0114",
+         "w": "gelagat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 764"
+        },
+        {
+         "id": "ML-G3-0115",
+         "w": "bertentangan pandangan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 764"
+        },
+        {
+         "id": "ML-G3-0116",
+         "w": "ekspresi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 764"
+        },
+        {
+         "id": "ML-G3-0117",
+         "w": "niat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 764"
+        },
+        {
+         "id": "ML-G3-0118",
+         "w": "mengawal perasaan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 764"
+        },
+        {
+         "id": "ML-G3-0119",
+         "w": "respons yang wajar",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 764"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Perkataan Yang Mana Satu",
+       "hlm": "4–7",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0120",
+         "w": "Peka",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 819"
+        },
+        {
+         "id": "ML-G3-0121",
+         "w": "rujukan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 819"
+        },
+        {
+         "id": "ML-G3-0122",
+         "w": "terlajak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 819"
+        },
+        {
+         "id": "ML-G3-0123",
+         "w": "undur",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 819"
+        },
+        {
+         "id": "ML-G3-0124",
+         "w": "padah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 819"
+        },
+        {
+         "id": "ML-G3-0125",
+         "w": "puncak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 819"
+        },
+        {
+         "id": "ML-G3-0126",
+         "w": "rombongan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 819"
+        },
+        {
+         "id": "ML-G3-0127",
+         "w": "nenek kebayan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 819"
+        },
+        {
+         "id": "ML-G3-0128",
+         "w": "syarat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 819"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Sesuaikanlah",
+       "hlm": "8–10",
+       "mahir_bahasa": "Kata Penguat",
+       "words": [
+        {
+         "id": "ML-G3-0129",
+         "w": "sapaan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 943"
+        },
+        {
+         "id": "ML-G3-0130",
+         "w": "lembaga",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 943"
+        },
+        {
+         "id": "ML-G3-0131",
+         "w": "warisan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 943"
+        },
+        {
+         "id": "ML-G3-0132",
+         "w": "gelaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 943"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Bersantun",
+       "hlm": "11–14",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0133",
+         "w": "Terlajak perahu boleh diundur, terlajak kata buruk padahnya",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1018"
+        },
+        {
+         "id": "ML-G3-0134",
+         "w": "Jaga hati",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1018"
+        },
+        {
+         "id": "ML-G3-0135",
+         "w": "Dari telaga yang jernih, tidak akan mengalir air yang keruh",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1018"
+        },
+        {
+         "id": "ML-G3-0136",
+         "w": "menegur",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1026"
+        },
+        {
+         "id": "ML-G3-0137",
+         "w": "adab",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1026"
+        },
+        {
+         "id": "ML-G3-0138",
+         "w": "telaga",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1026"
+        },
+        {
+         "id": "ML-G3-0139",
+         "w": "berwaspada",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1026"
+        },
+        {
+         "id": "ML-G3-0140",
+         "w": "dililitkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1026"
+        },
+        {
+         "id": "ML-G3-0141",
+         "w": "diraut",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1026"
+        },
+        {
+         "id": "ML-G3-0142",
+         "w": "wadah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 6",
+     "buku": "1B",
+     "tajuk": "Jemput Makan!",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "16–17",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0143",
+         "w": "sedap",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1382"
+        },
+        {
+         "id": "ML-G3-0144",
+         "w": "berbeza",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1382"
+        },
+        {
+         "id": "ML-G3-0145",
+         "w": "menambah selera",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1382"
+        },
+        {
+         "id": "ML-G3-0146",
+         "w": "kepelbagaian pilihan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1382"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Nasib Si Nasi",
+       "hlm": "18–23",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0147",
+         "w": "lakuran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1426"
+        },
+        {
+         "id": "ML-G3-0148",
+         "w": "fusion",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1426"
+        },
+        {
+         "id": "ML-G3-0149",
+         "w": "menyara",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1426"
+        },
+        {
+         "id": "ML-G3-0150",
+         "w": "jemu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1426"
+        },
+        {
+         "id": "ML-G3-0151",
+         "w": "menyajikan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1426"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Makanan Budaya Kita?",
+       "hlm": "24–27",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0152",
+         "w": "ke mana tumpahnya kuah kalau tidak ke nasi",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1532"
+        },
+        {
+         "id": "ML-G3-0153",
+         "w": "kuat ketam kerana sepit, kuat burung kerana sayap",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1532"
+        },
+        {
+         "id": "ML-G3-0154",
+         "w": "serumpun bak serai, sesusun bak sirih",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1532"
+        },
+        {
+         "id": "ML-G3-0155",
+         "w": "simbolik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1543"
+        },
+        {
+         "id": "ML-G3-0156",
+         "w": "mauduk",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1543"
+        },
+        {
+         "id": "ML-G3-0157",
+         "w": "hujahan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1543"
+        },
+        {
+         "id": "ML-G3-0158",
+         "w": "penyokong",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1543"
+        },
+        {
+         "id": "ML-G3-0159",
+         "w": "penyanggah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1543"
+        },
+        {
+         "id": "ML-G3-0160",
+         "w": "kesinambungan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1543"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Makanan Kita, Identiti Kita",
+       "hlm": "28–30",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0161",
+         "w": "berdaulat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1670"
+        },
+        {
+         "id": "ML-G3-0162",
+         "w": "lupa daratan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1670"
+        },
+        {
+         "id": "ML-G3-0163",
+         "w": "naik hantu",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1670"
+        },
+        {
+         "id": "ML-G3-0164",
+         "w": "gerun",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 1670"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 7",
+     "buku": "1B",
+     "tajuk": "Tika Tercabar Cari Ikhtiar",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "32–33",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0165",
+         "w": "tekanan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2060"
+        },
+        {
+         "id": "ML-G3-0166",
+         "w": "menangani",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2060"
+        },
+        {
+         "id": "ML-G3-0167",
+         "w": "masalah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2060"
+        },
+        {
+         "id": "ML-G3-0168",
+         "w": "cabaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2060"
+        },
+        {
+         "id": "ML-G3-0169",
+         "w": "berbeza",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2060"
+        },
+        {
+         "id": "ML-G3-0170",
+         "w": "pelik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2060"
+        },
+        {
+         "id": "ML-G3-0171",
+         "w": "menghormati",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2060"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Dunia Remaja Mengapakah cabaran berlaku",
+       "hlm": "34–35",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0172",
+         "w": "melayari",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2117"
+        },
+        {
+         "id": "ML-G3-0173",
+         "w": "tertumpu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2117"
+        },
+        {
+         "id": "ML-G3-0174",
+         "w": "ulang-alik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2117"
+        },
+        {
+         "id": "ML-G3-0175",
+         "w": "resah gelisah",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2117"
+        },
+        {
+         "id": "ML-G3-0176",
+         "w": "peribadi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2117"
+        },
+        {
+         "id": "ML-G3-0177",
+         "w": "membelenggu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2117"
+        },
+        {
+         "id": "ML-G3-0178",
+         "w": "perangsang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2117"
+        },
+        {
+         "id": "ML-G3-0179",
+         "w": "menyerah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2117"
+        },
+        {
+         "id": "ML-G3-0180",
+         "w": "kelaziman",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2117"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Ke Kiri atau Ke Kanan",
+       "hlm": "36–39",
+       "mahir_bahasa": "Kependekan perkataan",
+       "words": [
+        {
+         "id": "ML-G3-0181",
+         "w": "seperti menghela rambut dalam tepung; rambut jangan putus, tepung jangan terserak",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2216"
+        },
+        {
+         "id": "ML-G3-0182",
+         "w": "pertimbangan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2230"
+        },
+        {
+         "id": "ML-G3-0183",
+         "w": "ikhtiar",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2230"
+        },
+        {
+         "id": "ML-G3-0184",
+         "w": "menangani",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2230"
+        },
+        {
+         "id": "ML-G3-0185",
+         "w": "melanda",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2230"
+        },
+        {
+         "id": "ML-G3-0186",
+         "w": "tawaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2230"
+        },
+        {
+         "id": "ML-G3-0187",
+         "w": "dilema",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2230"
+        },
+        {
+         "id": "ML-G3-0188",
+         "w": "menilai",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2230"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Pilihan Menentukan Perjalanan",
+       "hlm": "40–44",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0189",
+         "w": "hutang emas dapat dibayar, hutang budi dibawa mati",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2406"
+        },
+        {
+         "id": "ML-G3-0190",
+         "w": "air pun ada pasang surutnya",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2406"
+        },
+        {
+         "id": "ML-G3-0191",
+         "w": "keprihatinan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2415"
+        },
+        {
+         "id": "ML-G3-0192",
+         "w": "berkat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2415"
+        },
+        {
+         "id": "ML-G3-0193",
+         "w": "melakar",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2415"
+        },
+        {
+         "id": "ML-G3-0194",
+         "w": "memisit",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2415"
+        },
+        {
+         "id": "ML-G3-0195",
+         "w": "ghairah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2415"
+        },
+        {
+         "id": "ML-G3-0196",
+         "w": "segirang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2415"
+        },
+        {
+         "id": "ML-G3-0197",
+         "w": "bertubi-tubi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2415"
+        },
+        {
+         "id": "ML-G3-0198",
+         "w": "terlintas",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2415"
+        },
+        {
+         "id": "ML-G3-0199",
+         "w": "benak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2415"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 8",
+     "buku": "1B",
+     "tajuk": "Melentur Buluh Biar Dari Rebungnya",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "46–47",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0200",
+         "w": "Pantri",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2832"
+        },
+        {
+         "id": "ML-G3-0201",
+         "w": "masyarakat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2832"
+        },
+        {
+         "id": "ML-G3-0202",
+         "w": "menyumbang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2832"
+        },
+        {
+         "id": "ML-G3-0203",
+         "w": "derma",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2832"
+        },
+        {
+         "id": "ML-G3-0204",
+         "w": "pertukaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2832"
+        },
+        {
+         "id": "ML-G3-0205",
+         "w": "konsep",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2832"
+        },
+        {
+         "id": "ML-G3-0206",
+         "w": "kemampuan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2832"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Tangan Yang Memberi",
+       "hlm": "48–50",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0207",
+         "w": "memberi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0208",
+         "w": "berkerumun",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0209",
+         "w": "pantri",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0210",
+         "w": "gelagat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0211",
+         "w": "sukarelawan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0212",
+         "w": "ganti",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0213",
+         "w": "mampu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0214",
+         "w": "lapisan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0215",
+         "w": "menggeledah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0216",
+         "w": "diharungi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        },
+        {
+         "id": "ML-G3-0217",
+         "w": "dapur masyarakat",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2885"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Tangan yang menerima",
+       "hlm": "51–55",
+       "mahir_bahasa": "Kata Bilangan dan Penjodoh Bilangan",
+       "words": [
+        {
+         "id": "ML-G3-0218",
+         "w": "Hidup kayu berbuah, hidup manusia berjasa",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2993"
+        },
+        {
+         "id": "ML-G3-0219",
+         "w": "Melentur buluh biarlah dari rebung",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2993"
+        },
+        {
+         "id": "ML-G3-0220",
+         "w": "Berat sama dipikul, ringan sama dijinjing",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2993"
+        },
+        {
+         "id": "ML-G3-0221",
+         "w": "Bukit sama didaki, lurah sama dituruni",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 2993"
+        },
+        {
+         "id": "ML-G3-0222",
+         "w": "Melentur",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3008"
+        },
+        {
+         "id": "ML-G3-0223",
+         "w": "jinjing",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3008"
+        },
+        {
+         "id": "ML-G3-0224",
+         "w": "lurahSumbangan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3008"
+        },
+        {
+         "id": "ML-G3-0225",
+         "w": "dapur masyarakat",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3008"
+        },
+        {
+         "id": "ML-G3-0226",
+         "w": "inisiatif",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3008"
+        },
+        {
+         "id": "ML-G3-0227",
+         "w": "berjasa",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3008"
+        },
+        {
+         "id": "ML-G3-0228",
+         "w": "rawatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3008"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Tiada Usaha Seindah Jasa",
+       "hlm": "56–60",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0229",
+         "w": "Diharapkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0230",
+         "w": "bermakna",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0231",
+         "w": "infografik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0232",
+         "w": "kalut",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0233",
+         "w": "celaru",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0234",
+         "w": "tampil",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0235",
+         "w": "menggelodak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0236",
+         "w": "nazak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0237",
+         "w": "terukir",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0238",
+         "w": "crowdfunding",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0239",
+         "w": "wadah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0240",
+         "w": "keperluan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        },
+        {
+         "id": "ML-G3-0241",
+         "w": "kepentingan diri",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru Ekspres 1B 110621, baris 3120"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "Menengah 2",
+   "units": [
+    {
+     "unit": "Unit 1",
+     "buku": "2A",
+     "tajuk": "Percuma Tapi Berharga",
+     "components": [
+      {
+       "component": "Bahagian 1: Hendak Buat Apa",
+       "hlm": "4–6",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0242",
+         "w": "merentas",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        },
+        {
+         "id": "ML-G3-0243",
+         "w": "masa senggang",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        },
+        {
+         "id": "ML-G3-0244",
+         "w": "diceburi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        },
+        {
+         "id": "ML-G3-0245",
+         "w": "terserempak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        },
+        {
+         "id": "ML-G3-0246",
+         "w": "berputik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        },
+        {
+         "id": "ML-G3-0247",
+         "w": "pemangkin",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        },
+        {
+         "id": "ML-G3-0248",
+         "w": "melaksanakan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        },
+        {
+         "id": "ML-G3-0249",
+         "w": "penentu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        },
+        {
+         "id": "ML-G3-0250",
+         "w": "secangkir",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        },
+        {
+         "id": "ML-G3-0251",
+         "w": "pegangan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 838"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Seronoknya!",
+       "hlm": "7–9",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0252",
+         "w": "masa itu emas",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 949"
+        },
+        {
+         "id": "ML-G3-0253",
+         "w": "pagi tidak dibuang, senja tidak dikejar",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 949"
+        },
+        {
+         "id": "ML-G3-0254",
+         "w": "berbuat di alang tahun, belayar di luar musim",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 949"
+        },
+        {
+         "id": "ML-G3-0255",
+         "w": "pakar",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 961"
+        },
+        {
+         "id": "ML-G3-0256",
+         "w": "teroka",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 961"
+        },
+        {
+         "id": "ML-G3-0257",
+         "w": "lasak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 961"
+        },
+        {
+         "id": "ML-G3-0258",
+         "w": "wadah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 961"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Nikmat Dirasa, Dikongsi Bersama",
+       "hlm": "10–16",
+       "mahir_bahasa": "Kata adjektif pancaindera",
+       "words": [
+        {
+         "id": "ML-G3-0259",
+         "w": "pertubuhan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1057"
+        },
+        {
+         "id": "ML-G3-0260",
+         "w": "pelopor",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1057"
+        },
+        {
+         "id": "ML-G3-0261",
+         "w": "mengusulkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1057"
+        },
+        {
+         "id": "ML-G3-0262",
+         "w": "bercambah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1057"
+        },
+        {
+         "id": "ML-G3-0263",
+         "w": "kemaslahatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1057"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 2",
+     "buku": "2A",
+     "tajuk": "Peduli Diri?",
+     "components": [
+      {
+       "component": "Bahagian 1: USAH DIABAIKAN Pentingkah penjagaan diri",
+       "hlm": "20–22",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0264",
+         "w": "seperti telinga kuali",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0265",
+         "w": "umpama orang mengantuk disorongkan bantal",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0266",
+         "w": "cekap",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0267",
+         "w": "rumit",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0268",
+         "w": "jadualkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0269",
+         "w": "khusyuk",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0270",
+         "w": "sasarkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0271",
+         "w": "pengamatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0272",
+         "w": "alasan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0273",
+         "w": "memperuntukkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0274",
+         "w": "tuntutan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0275",
+         "w": "diimbangi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0276",
+         "w": "mati kutu",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0277",
+         "w": "mendewasakan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0278",
+         "w": "dibangkitkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0279",
+         "w": "wajar",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        },
+        {
+         "id": "ML-G3-0280",
+         "w": "memperhalus",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1467"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Cari Tahu",
+       "hlm": "23–29",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0281",
+         "w": "rencam",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0282",
+         "w": "pemberitahuan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0283",
+         "w": "aura",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0284",
+         "w": "rawatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0285",
+         "w": "tengkujuh",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0286",
+         "w": "berkerincing",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0287",
+         "w": "menempel",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0288",
+         "w": "bunga kantan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0289",
+         "w": "nista",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0290",
+         "w": "melengket",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0291",
+         "w": "memalit",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0292",
+         "w": "tetes",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        },
+        {
+         "id": "ML-G3-0293",
+         "w": "toko",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1647"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Terapkan",
+       "hlm": "30–32",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0294",
+         "w": "bercelaru",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 1842"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 3",
+     "buku": "2A",
+     "tajuk": "Gelombang Perubahan",
+     "components": [
+      {
+       "component": "Bahagian 1: Liku-liku Kehidupan",
+       "hlm": "36–39",
+       "mahir_bahasa": "Penanda Wacana (Urutan dan Waktu)",
+       "words": [
+        {
+         "id": "ML-G3-0295",
+         "w": "kudapan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2186"
+        },
+        {
+         "id": "ML-G3-0296",
+         "w": "lakaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2186"
+        },
+        {
+         "id": "ML-G3-0297",
+         "w": "pesanan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2186"
+        },
+        {
+         "id": "ML-G3-0298",
+         "w": "berserabut",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2186"
+        },
+        {
+         "id": "ML-G3-0299",
+         "w": "tautan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2186"
+        },
+        {
+         "id": "ML-G3-0300",
+         "w": "kesinambungan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2186"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Perubahan, Perlu",
+       "hlm": "40–42",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0301",
+         "w": "hantaran cerita",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2342"
+        },
+        {
+         "id": "ML-G3-0302",
+         "w": "kepasrahan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2342"
+        },
+        {
+         "id": "ML-G3-0303",
+         "w": "biara",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2342"
+        },
+        {
+         "id": "ML-G3-0304",
+         "w": "polis preman",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2342"
+        },
+        {
+         "id": "ML-G3-0305",
+         "w": "dikerahkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2342"
+        },
+        {
+         "id": "ML-G3-0306",
+         "w": "prasangka",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2342"
+        },
+        {
+         "id": "ML-G3-0307",
+         "w": "kesuraman",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2342"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Terus Melangkah!",
+       "hlm": "43–48",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0308",
+         "w": "besar kapal besarlah gelombang",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2501"
+        },
+        {
+         "id": "ML-G3-0309",
+         "w": "bayang-bayang sepanjang tubuh, selimut sepanjang badan",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2501"
+        },
+        {
+         "id": "ML-G3-0310",
+         "w": "sudah terhantuk baru terngadah",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2501"
+        },
+        {
+         "id": "ML-G3-0311",
+         "w": "mengendahkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2518"
+        },
+        {
+         "id": "ML-G3-0312",
+         "w": "krisis",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 2518"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 4",
+     "buku": "2A",
+     "tajuk": "Tebarkan Sayapmu",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "50–51",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0313",
+         "w": "melancong",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0314",
+         "w": "menarik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0315",
+         "w": "salji",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0316",
+         "w": "Eropah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0317",
+         "w": "mengembara",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0318",
+         "w": "budaya",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0319",
+         "w": "makanan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0320",
+         "w": "sejarah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0321",
+         "w": "teruja",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0322",
+         "w": "realiti terimbuh (AR)",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        },
+        {
+         "id": "ML-G3-0323",
+         "w": "realiti virtual",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3117"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Mahu Mengembara",
+       "hlm": "52–55",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0324",
+         "w": "perantauan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        },
+        {
+         "id": "ML-G3-0325",
+         "w": "usai",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        },
+        {
+         "id": "ML-G3-0326",
+         "w": "meneroka",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        },
+        {
+         "id": "ML-G3-0327",
+         "w": "tangkap layar",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        },
+        {
+         "id": "ML-G3-0328",
+         "w": "budaya pop",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        },
+        {
+         "id": "ML-G3-0329",
+         "w": "jurusan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        },
+        {
+         "id": "ML-G3-0330",
+         "w": "canggung",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        },
+        {
+         "id": "ML-G3-0331",
+         "w": "terpesona",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        },
+        {
+         "id": "ML-G3-0332",
+         "w": "teruja",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        },
+        {
+         "id": "ML-G3-0333",
+         "w": "menerawang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3180"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Apakah Caranya",
+       "hlm": "56–58",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0334",
+         "w": "sempadan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3298"
+        },
+        {
+         "id": "ML-G3-0335",
+         "w": "busana",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3298"
+        },
+        {
+         "id": "ML-G3-0336",
+         "w": "diperagakan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3298"
+        },
+        {
+         "id": "ML-G3-0337",
+         "w": "cekalkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3298"
+        },
+        {
+         "id": "ML-G3-0338",
+         "w": "finale",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3298"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Jauh Perjalanan, Luas Pemandangan",
+       "hlm": "59–64",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0339",
+         "w": "Seperti katak di bawah tempurung",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3454"
+        },
+        {
+         "id": "ML-G3-0340",
+         "w": "Di mana bumi dipijak, di situ langit dijunjung",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3454"
+        },
+        {
+         "id": "ML-G3-0341",
+         "w": "Hujan emas di negeri orang, hujan batu di negeri sendiri",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3454"
+        },
+        {
+         "id": "ML-G3-0342",
+         "w": "hasrat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3459"
+        },
+        {
+         "id": "ML-G3-0343",
+         "w": "matang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3459"
+        },
+        {
+         "id": "ML-G3-0344",
+         "w": "perspektif",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3459"
+        },
+        {
+         "id": "ML-G3-0345",
+         "w": "sekelumit",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3459"
+        },
+        {
+         "id": "ML-G3-0346",
+         "w": "sanubari",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3459"
+        },
+        {
+         "id": "ML-G3-0347",
+         "w": "serabut",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3459"
+        },
+        {
+         "id": "ML-G3-0348",
+         "w": "tohmahan 6 MASA",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 3459"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Tidak berlabel",
+     "buku": "2A",
+     "tajuk": null,
+     "components": [
+      {
+       "component": "Tidak berlabel",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0349",
+         "w": "berbuat di alang tahun, belayar di",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2A Ekspres 211221, baris 634"
+        },
+        {
+         "id": "ML-G3-0451",
+         "w": "Banyak udang",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 573"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 5",
+     "buku": "2B",
+     "tajuk": "Aku, Kita, Mereka",
+     "components": [
+      {
+       "component": "Bahagian 1: Mengikut, Diikuti atau Terikut-ikut",
+       "hlm": "4–6",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0350",
+         "w": "menguruskan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 780"
+        },
+        {
+         "id": "ML-G3-0351",
+         "w": "persetujuan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 780"
+        },
+        {
+         "id": "ML-G3-0352",
+         "w": "pencetus",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 780"
+        },
+        {
+         "id": "ML-G3-0353",
+         "w": "usulan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 780"
+        },
+        {
+         "id": "ML-G3-0354",
+         "w": "sohor kini",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 780"
+        },
+        {
+         "id": "ML-G3-0355",
+         "w": "bersatu hati",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 780"
+        },
+        {
+         "id": "ML-G3-0356",
+         "w": "pertelingkahan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 780"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Sudah Jadi Trend",
+       "hlm": "7–10",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0357",
+         "w": "Bingsu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 899"
+        },
+        {
+         "id": "ML-G3-0358",
+         "w": "terpapar",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 899"
+        },
+        {
+         "id": "ML-G3-0359",
+         "w": "gimik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 899"
+        },
+        {
+         "id": "ML-G3-0360",
+         "w": "sci-fi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 899"
+        },
+        {
+         "id": "ML-G3-0361",
+         "w": "keberatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 899"
+        },
+        {
+         "id": "ML-G3-0362",
+         "w": "subbudaya",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 899"
+        },
+        {
+         "id": "ML-G3-0363",
+         "w": "lingo",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 899"
+        },
+        {
+         "id": "ML-G3-0364",
+         "w": "mengungkapkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 899"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Identiti",
+       "hlm": "11–16",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0365",
+         "w": "Seperti kerbau dicucuk hidung",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1049"
+        },
+        {
+         "id": "ML-G3-0366",
+         "w": "Seperti embun di hujung rumput",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1049"
+        },
+        {
+         "id": "ML-G3-0367",
+         "w": "Banyak udang banyak garam, banyak orang banyak ragam",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1049"
+        },
+        {
+         "id": "ML-G3-0368",
+         "w": "Bulat air kerana pembetung, bulat manusia kerana muafakat",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1049"
+        },
+        {
+         "id": "ML-G3-0369",
+         "w": "jaket berhud",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        },
+        {
+         "id": "ML-G3-0370",
+         "w": "terjamin",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        },
+        {
+         "id": "ML-G3-0371",
+         "w": "memutuskan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        },
+        {
+         "id": "ML-G3-0372",
+         "w": "tinjauan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        },
+        {
+         "id": "ML-G3-0373",
+         "w": "wadah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        },
+        {
+         "id": "ML-G3-0374",
+         "w": "bermuhasabah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        },
+        {
+         "id": "ML-G3-0375",
+         "w": "ditanak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        },
+        {
+         "id": "ML-G3-0376",
+         "w": "sayup-sayup",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        },
+        {
+         "id": "ML-G3-0377",
+         "w": "pola pemikiran",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        },
+        {
+         "id": "ML-G3-0378",
+         "w": "berkesempatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1062"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 6",
+     "buku": "2B",
+     "tajuk": "Tatkala Cinta Berputik",
+     "components": [
+      {
+       "component": "Bahagian 1: Adakah ini Tandanya Sayang",
+       "hlm": "20–22",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0379",
+         "w": "menyahut",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1554"
+        },
+        {
+         "id": "ML-G3-0380",
+         "w": "kerjaya",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1554"
+        },
+        {
+         "id": "ML-G3-0381",
+         "w": "berbakti",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1554"
+        },
+        {
+         "id": "ML-G3-0382",
+         "w": "fikir masak-masak",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1554"
+        },
+        {
+         "id": "ML-G3-0383",
+         "w": "serba salah",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1554"
+        },
+        {
+         "id": "ML-G3-0384",
+         "w": "berserabut",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1554"
+        },
+        {
+         "id": "ML-G3-0385",
+         "w": "berkecamuk",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1554"
+        },
+        {
+         "id": "ML-G3-0386",
+         "w": "saksama",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1554"
+        },
+        {
+         "id": "ML-G3-0387",
+         "w": "tanding",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1554"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Bila Cinta Menyala",
+       "hlm": "23–27",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0388",
+         "w": "Hati hendak semua jadi",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1668"
+        },
+        {
+         "id": "ML-G3-0389",
+         "w": "Air dicencang tidak akan putus",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1668"
+        },
+        {
+         "id": "ML-G3-0390",
+         "w": "Batu pun empuk, jangankan hati manusia",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1668"
+        },
+        {
+         "id": "ML-G3-0391",
+         "w": "Luka di tangan nampak berdarah, luka di hati siapa yang tahu",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1668"
+        },
+        {
+         "id": "ML-G3-0392",
+         "w": "keberangkatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1668"
+        },
+        {
+         "id": "ML-G3-0393",
+         "w": "bercampur baur",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1668"
+        },
+        {
+         "id": "ML-G3-0394",
+         "w": "khuatir",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1668"
+        },
+        {
+         "id": "ML-G3-0395",
+         "w": "memunggah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1668"
+        },
+        {
+         "id": "ML-G3-0396",
+         "w": "diagih-agihkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1668"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Cinta Monyet atau Cinta Abadi",
+       "hlm": "28–32",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0397",
+         "w": "cinta monyet",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        },
+        {
+         "id": "ML-G3-0398",
+         "w": "menyala",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        },
+        {
+         "id": "ML-G3-0399",
+         "w": "kental",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        },
+        {
+         "id": "ML-G3-0400",
+         "w": "memperjuangkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        },
+        {
+         "id": "ML-G3-0401",
+         "w": "obor",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        },
+        {
+         "id": "ML-G3-0402",
+         "w": "pancaroba",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        },
+        {
+         "id": "ML-G3-0403",
+         "w": "pendorong. Tersendat",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        },
+        {
+         "id": "ML-G3-0404",
+         "w": "tamsilan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        },
+        {
+         "id": "ML-G3-0405",
+         "w": "bening",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        },
+        {
+         "id": "ML-G3-0406",
+         "w": "berkopiah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 1829"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 7",
+     "buku": "2B",
+     "tajuk": "Railah Ilmu, Raikan Dirimu",
+     "components": [
+      {
+       "component": "Bahagian 1: Belajar Terus, Terus Belajar",
+       "hlm": "36–39",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0407",
+         "w": "Kalau ada kemahuan, di situ ada jalan",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0408",
+         "w": "Belakang parang jikalau diasah nescaya tajam",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0409",
+         "w": "Apa guna kemenyan sebesar tungku kalau tidak dibakar",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0410",
+         "w": "faktor",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0411",
+         "w": "terpaku",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0412",
+         "w": "khusyuk",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0413",
+         "w": "aksara",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0414",
+         "w": "diasah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0415",
+         "w": "ketekalan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0416",
+         "w": "bersara",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0417",
+         "w": "korporat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0418",
+         "w": "kemenyan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0419",
+         "w": "dikelolakan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        },
+        {
+         "id": "ML-G3-0420",
+         "w": "mempertingkatkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2248"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Pelita Hidup",
+       "hlm": "40–44",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0421",
+         "w": "disebarluaskan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2404"
+        },
+        {
+         "id": "ML-G3-0422",
+         "w": "pemasaran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2404"
+        },
+        {
+         "id": "ML-G3-0423",
+         "w": "melancarkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2404"
+        },
+        {
+         "id": "ML-G3-0424",
+         "w": "membahang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2404"
+        },
+        {
+         "id": "ML-G3-0425",
+         "w": "belati",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2404"
+        },
+        {
+         "id": "ML-G3-0426",
+         "w": "menyusuk",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2404"
+        },
+        {
+         "id": "ML-G3-0427",
+         "w": "tempurung",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2404"
+        },
+        {
+         "id": "ML-G3-0428",
+         "w": "melayan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2404"
+        },
+        {
+         "id": "ML-G3-0429",
+         "w": "ketinggalan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2404"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Yang Elok, Kita Contohi",
+       "hlm": "45–48",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0430",
+         "w": "Ulasan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2538"
+        },
+        {
+         "id": "ML-G3-0431",
+         "w": "memperkukuh",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 2538"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 8",
+     "buku": "2B",
+     "tajuk": "Berani Bermimpi",
+     "components": [
+      {
+       "component": "Bahagian 1: Impian Kita Apakah aspirasi kamu",
+       "hlm": "52–55",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0432",
+         "w": "Genggam bara api biar sampai jadi arang",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3033"
+        },
+        {
+         "id": "ML-G3-0433",
+         "w": "Hendak seribu daya, tidak hendak seribu dalih",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3033"
+        },
+        {
+         "id": "ML-G3-0434",
+         "w": "Kalau takut dilambung ombak, jangan berumah di tepi pantai",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3033"
+        },
+        {
+         "id": "ML-G3-0435",
+         "w": "sejajar",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3033"
+        },
+        {
+         "id": "ML-G3-0436",
+         "w": "forum",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3033"
+        },
+        {
+         "id": "ML-G3-0437",
+         "w": "bermuhasabah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3033"
+        },
+        {
+         "id": "ML-G3-0438",
+         "w": "mengamati",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3033"
+        },
+        {
+         "id": "ML-G3-0439",
+         "w": "empayar",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3033"
+        },
+        {
+         "id": "ML-G3-0440",
+         "w": "kata jamak",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3033"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Hari Esok Milik Kita",
+       "hlm": "60–62",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0441",
+         "w": "alatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        },
+        {
+         "id": "ML-G3-0442",
+         "w": "takjub",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        },
+        {
+         "id": "ML-G3-0443",
+         "w": "bertatih-tatih",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        },
+        {
+         "id": "ML-G3-0444",
+         "w": "menyimpulkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        },
+        {
+         "id": "ML-G3-0445",
+         "w": "bersemangat waja",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        },
+        {
+         "id": "ML-G3-0446",
+         "w": "mempertaruhkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        },
+        {
+         "id": "ML-G3-0447",
+         "w": "menyerah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        },
+        {
+         "id": "ML-G3-0448",
+         "w": "kelelahan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        },
+        {
+         "id": "ML-G3-0449",
+         "w": "berbinar",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        },
+        {
+         "id": "ML-G3-0450",
+         "w": "menuntun",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 2B Ekspres 240622, baris 3270"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "Menengah 3",
+   "units": [
+    {
+     "unit": "Unit 1",
+     "buku": "3",
+     "tajuk": "Selami Duniaku",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0452",
+         "w": "hak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 823"
+        },
+        {
+         "id": "ML-G3-0453",
+         "w": "keistimewaan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 823"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Saya juga Berhak!",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0454",
+         "w": "saksama",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 974"
+        },
+        {
+         "id": "ML-G3-0455",
+         "w": "terbuka",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 974"
+        },
+        {
+         "id": "ML-G3-0456",
+         "w": "kolektif",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 974"
+        },
+        {
+         "id": "ML-G3-0457",
+         "w": "keprihatinan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 974"
+        },
+        {
+         "id": "ML-G3-0458",
+         "w": "pengisytirahan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 974"
+        },
+        {
+         "id": "ML-G3-0459",
+         "w": "artikel",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 974"
+        },
+        {
+         "id": "ML-G3-0460",
+         "w": "piagam",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 974"
+        },
+        {
+         "id": "ML-G3-0461",
+         "w": "dilema",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 974"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Stereotaip? Prejudis",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0462",
+         "w": "stereotaip",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0463",
+         "w": "prejudis",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0464",
+         "w": "diskriminasi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0465",
+         "w": "ras",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0466",
+         "w": "melambangkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0467",
+         "w": "kemodenan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0468",
+         "w": "faktor",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0469",
+         "w": "mempengaruhi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0470",
+         "w": "dibelenggu",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0471",
+         "w": "meloloskan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0472",
+         "w": "penderaan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0473",
+         "w": "bertunjangkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0474",
+         "w": "pengadilan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0475",
+         "w": "berhasil",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        },
+        {
+         "id": "ML-G3-0476",
+         "w": "mendampingi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1217"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Ayuh, Selami Dahulu!",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0477",
+         "w": "duduk sama rendah, berdiri sama tinggi",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1442"
+        },
+        {
+         "id": "ML-G3-0478",
+         "w": "tongkat membawa rebah",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1442"
+        },
+        {
+         "id": "ML-G3-0479",
+         "w": "berasas",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1452"
+        },
+        {
+         "id": "ML-G3-0480",
+         "w": "berwibawa",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1452"
+        },
+        {
+         "id": "ML-G3-0481",
+         "w": "mengasimilasikan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1452"
+        },
+        {
+         "id": "ML-G3-0482",
+         "w": "perlagaan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1452"
+        },
+        {
+         "id": "ML-G3-0483",
+         "w": "menyelami",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1452"
+        },
+        {
+         "id": "ML-G3-0484",
+         "w": "meruncing Kata majmuk (tanah air",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 1452"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 2",
+     "buku": "3",
+     "tajuk": "Warna Suara",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "24–25",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0485",
+         "w": "bersuara",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2407"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Kubersuara",
+       "hlm": "26–32",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0486",
+         "w": "wujud",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2483"
+        },
+        {
+         "id": "ML-G3-0487",
+         "w": "merintis",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2483"
+        },
+        {
+         "id": "ML-G3-0488",
+         "w": "persada",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2483"
+        },
+        {
+         "id": "ML-G3-0489",
+         "w": "memartabatkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2483"
+        },
+        {
+         "id": "ML-G3-0490",
+         "w": "melestarikan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2483"
+        },
+        {
+         "id": "ML-G3-0491",
+         "w": "falsafah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2483"
+        },
+        {
+         "id": "ML-G3-0492",
+         "w": "memperjuangkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2483"
+        },
+        {
+         "id": "ML-G3-0493",
+         "w": "mengalu-alukan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2483"
+        },
+        {
+         "id": "ML-G3-0494",
+         "w": "milenial dan berkecimpung",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2483"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Kusalurkan Suara",
+       "hlm": "32–35",
+       "mahir_bahasa": "Imbuhan ‘meN-..-kan’ dan ‘meN-..-i’",
+       "words": [
+        {
+         "id": "ML-G3-0495",
+         "w": "citra",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2654"
+        },
+        {
+         "id": "ML-G3-0496",
+         "w": "telatah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2654"
+        },
+        {
+         "id": "ML-G3-0497",
+         "w": "parodi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2654"
+        },
+        {
+         "id": "ML-G3-0498",
+         "w": "bangkit",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2654"
+        },
+        {
+         "id": "ML-G3-0499",
+         "w": "mengecam dan menggilap",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2654"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Tatkala Suara Hatiku Lantang Bergema",
+       "hlm": "36–44",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0500",
+         "w": "cakap siang pandang-pandang, cakap malam dengar-dengar",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2798"
+        },
+        {
+         "id": "ML-G3-0501",
+         "w": "terlajak perahu boleh diundur, terlajak kata buruk padahnya",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2798"
+        },
+        {
+         "id": "ML-G3-0502",
+         "w": "menganga baru meludah",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2798"
+        },
+        {
+         "id": "ML-G3-0503",
+         "w": "dikulum menjadi manikam, dimuntah menjadi sekam",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2798"
+        },
+        {
+         "id": "ML-G3-0504",
+         "w": "memudaratkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2812"
+        },
+        {
+         "id": "ML-G3-0505",
+         "w": "peka",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2812"
+        },
+        {
+         "id": "ML-G3-0506",
+         "w": "pengasas",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2812"
+        },
+        {
+         "id": "ML-G3-0507",
+         "w": "amali dan konvensional",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 2812"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 3",
+     "buku": "3",
+     "tajuk": "Bukan Seperti Enau Dalam Belukar",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "46–47",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0508",
+         "w": "tokoh",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3218"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Bukan Sekadar Gelaran",
+       "hlm": "48–53",
+       "mahir_bahasa": "Gelaran ‘suri teladan’, ‘pengasas’ dan ‘pempengaruh’",
+       "words": [
+        {
+         "id": "ML-G3-0509",
+         "w": "jika asal benih yang baik, jatuh ke laut menjadi pulau",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3329"
+        },
+        {
+         "id": "ML-G3-0510",
+         "w": "sebab buah dikenal pohonnya",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3329"
+        },
+        {
+         "id": "ML-G3-0511",
+         "w": "hidup kayu berbuah, hidup manusia berjasa",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3329"
+        },
+        {
+         "id": "ML-G3-0512",
+         "w": "berbaloi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3346"
+        },
+        {
+         "id": "ML-G3-0513",
+         "w": "keperibadian",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3346"
+        },
+        {
+         "id": "ML-G3-0514",
+         "w": "pelopor",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3346"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Bukan Aku, Tetapi Dia",
+       "hlm": "54–56",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0515",
+         "w": "membelasah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3483"
+        },
+        {
+         "id": "ML-G3-0516",
+         "w": "sivik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3483"
+        },
+        {
+         "id": "ML-G3-0517",
+         "w": "tercegat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3483"
+        },
+        {
+         "id": "ML-G3-0518",
+         "w": "istilah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3483"
+        },
+        {
+         "id": "ML-G3-0519",
+         "w": "fenomena",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 3483"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 4",
+     "buku": "3",
+     "tajuk": "Sepakat Membawa Berkat",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "66 & 67",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0520",
+         "w": "memperkasakan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4117"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Jejak Mereka",
+       "hlm": "68–72",
+       "mahir_bahasa": "Menulis Ayat yang Ringkas lagi Padat",
+       "words": [
+        {
+         "id": "ML-G3-0521",
+         "w": "meninjau",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4264"
+        },
+        {
+         "id": "ML-G3-0522",
+         "w": "membelek-belek",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4264"
+        },
+        {
+         "id": "ML-G3-0523",
+         "w": "geran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4264"
+        },
+        {
+         "id": "ML-G3-0524",
+         "w": "komersial",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4264"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Mengorak Langkah",
+       "hlm": "73–79",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0525",
+         "w": "sediakan payung sebelum hujan",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4472"
+        },
+        {
+         "id": "ML-G3-0526",
+         "w": "condong ditumpil, lemah dianduh",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4472"
+        },
+        {
+         "id": "ML-G3-0527",
+         "w": "sehari selembar benang lama-lama menjadi kain",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4472"
+        },
+        {
+         "id": "ML-G3-0528",
+         "w": "mengembirikan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        },
+        {
+         "id": "ML-G3-0529",
+         "w": "pedati",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        },
+        {
+         "id": "ML-G3-0530",
+         "w": "rongga",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        },
+        {
+         "id": "ML-G3-0531",
+         "w": "keinsapan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        },
+        {
+         "id": "ML-G3-0532",
+         "w": "chahaya",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        },
+        {
+         "id": "ML-G3-0533",
+         "w": "lebur",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        },
+        {
+         "id": "ML-G3-0534",
+         "w": "terpekur",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        },
+        {
+         "id": "ML-G3-0535",
+         "w": "tunda",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        },
+        {
+         "id": "ML-G3-0536",
+         "w": "kemahuan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        },
+        {
+         "id": "ML-G3-0537",
+         "w": "abdi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 4486"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 5",
+     "buku": "3",
+     "tajuk": "Tular",
+     "components": [
+      {
+       "component": "Bahagian 1: Aku Perlu Cari Tahu!",
+       "hlm": "90–97",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0538",
+         "w": "indah khabar dari rupa",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5366"
+        },
+        {
+         "id": "ML-G3-0539",
+         "w": "rantai besi dimakan bubuk",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5366"
+        },
+        {
+         "id": "ML-G3-0540",
+         "w": "• lawatan virtual",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5377"
+        },
+        {
+         "id": "ML-G3-0541",
+         "w": "mengemudi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5377"
+        },
+        {
+         "id": "ML-G3-0542",
+         "w": "antara muka",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5377"
+        },
+        {
+         "id": "ML-G3-0543",
+         "w": "tersuai",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5377"
+        },
+        {
+         "id": "ML-G3-0544",
+         "w": "dikerahkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5377"
+        },
+        {
+         "id": "ML-G3-0545",
+         "w": "diagnosis",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5377"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Kaji dan Terus Mengkaji!",
+       "hlm": "98–104",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0546",
+         "w": "• susulan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5624"
+        },
+        {
+         "id": "ML-G3-0547",
+         "w": "gejala",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5624"
+        },
+        {
+         "id": "ML-G3-0548",
+         "w": "paramedik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5624"
+        },
+        {
+         "id": "ML-G3-0549",
+         "w": "premis",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5624"
+        },
+        {
+         "id": "ML-G3-0550",
+         "w": "pensampelan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5624"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Apakah Kesimpulanmu",
+       "hlm": "105–109",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0551",
+         "w": "merembeskan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        },
+        {
+         "id": "ML-G3-0552",
+         "w": "menyelak",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        },
+        {
+         "id": "ML-G3-0553",
+         "w": "merungkaikan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        },
+        {
+         "id": "ML-G3-0554",
+         "w": "gejala",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        },
+        {
+         "id": "ML-G3-0555",
+         "w": "patologi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        },
+        {
+         "id": "ML-G3-0556",
+         "w": "mencetuskan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        },
+        {
+         "id": "ML-G3-0557",
+         "w": "gumam",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        },
+        {
+         "id": "ML-G3-0558",
+         "w": "kacukan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        },
+        {
+         "id": "ML-G3-0559",
+         "w": "baka",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        },
+        {
+         "id": "ML-G3-0560",
+         "w": "tundakan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 5783"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 6",
+     "buku": "3",
+     "tajuk": "Satu Untuk Semua, Semua Untuk Satu",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "112 & 113",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0561",
+         "w": "dunia tanpa sempadan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6333"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Terjalin Bersama",
+       "hlm": "114 & 115",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0562",
+         "w": "terpencil",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6409"
+        },
+        {
+         "id": "ML-G3-0563",
+         "w": "ahli falsafah",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6409"
+        },
+        {
+         "id": "ML-G3-0564",
+         "w": "naluri dan kebergantungan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6409"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Bersatu Teguh Bagaimanakah kebergantungan boleh",
+       "hlm": "116–119",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0565",
+         "w": "menjalin",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6532"
+        },
+        {
+         "id": "ML-G3-0566",
+         "w": "saksama",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6532"
+        },
+        {
+         "id": "ML-G3-0567",
+         "w": "makmur dan kemaslahatan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6532"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Sama Tetapi Tidak Serupa",
+       "hlm": "120–130",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0568",
+         "w": "menghayati",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6755"
+        },
+        {
+         "id": "ML-G3-0569",
+         "w": "menyinggung",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6755"
+        },
+        {
+         "id": "ML-G3-0570",
+         "w": "norma-norma",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6755"
+        },
+        {
+         "id": "ML-G3-0571",
+         "w": "wawasan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6755"
+        },
+        {
+         "id": "ML-G3-0572",
+         "w": "pengeksploitasian",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6755"
+        },
+        {
+         "id": "ML-G3-0573",
+         "w": "lantas",
+         "jenis": "kata",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6755"
+        },
+        {
+         "id": "ML-G3-0574",
+         "w": "dinamik dan ilham",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 6755"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Tidak berlabel",
+     "buku": "3",
+     "tajuk": null,
+     "components": [
+      {
+       "component": "Tidak berlabel",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0575",
+         "w": "cakap siang pandang-pandang, cakap malam",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru JATi 3 Ekspres Final 181222, baris 618"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "Menengah 4",
+   "units": [
+    {
+     "unit": "Unit 1",
+     "buku": "4",
+     "tajuk": "Meniti Era Teknologi Baharu",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0576",
+         "w": "futuristik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 752"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Menyelami Dunia AI",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0577",
+         "w": "pesat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 815"
+        },
+        {
+         "id": "ML-G3-0578",
+         "w": "sebati",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 815"
+        },
+        {
+         "id": "ML-G3-0579",
+         "w": "mengemudi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 815"
+        },
+        {
+         "id": "ML-G3-0580",
+         "w": "Metaverse",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 815"
+        },
+        {
+         "id": "ML-G3-0581",
+         "w": "Avatar",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 815"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Memudahkan atau Memudaratkan",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0582",
+         "w": "menguasai",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0583",
+         "w": "kemungkinan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0584",
+         "w": "durjana",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0585",
+         "w": "terhad",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0586",
+         "w": "canggih",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0587",
+         "w": "ancaman",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0588",
+         "w": "dahsyat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0589",
+         "w": "menceroboh",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0590",
+         "w": "menggodam",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0591",
+         "w": "rumit",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0592",
+         "w": "merevolusikan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        },
+        {
+         "id": "ML-G3-0593",
+         "w": "membendung",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 961"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Mendakap Teknologi",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0594",
+         "w": "di mana ada kemahuan, di situ ada jalan",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1127"
+        },
+        {
+         "id": "ML-G3-0595",
+         "w": "lain hulu lain parang, lain dulu lain sekarang",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1127"
+        },
+        {
+         "id": "ML-G3-0596",
+         "w": "sepuluh jong masuk kuala, anjing tetap bercawat ekor",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1127"
+        },
+        {
+         "id": "ML-G3-0597",
+         "w": "terkesima",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1127"
+        },
+        {
+         "id": "ML-G3-0598",
+         "w": "naluri",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1127"
+        },
+        {
+         "id": "ML-G3-0599",
+         "w": "empati",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1127"
+        },
+        {
+         "id": "ML-G3-0600",
+         "w": "disuntik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1127"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 2",
+     "buku": "4",
+     "tajuk": "Majulah!",
+     "components": [
+      {
+       "component": "Bahagian 1: Menelusuri Zaman Silam",
+       "hlm": "22–26",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0601",
+         "w": "kohort",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0602",
+         "w": "terusan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0603",
+         "w": "persepaduan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0604",
+         "w": "kemarau",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0605",
+         "w": "catuan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0606",
+         "w": "pencakar langit",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0607",
+         "w": "senandung",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0608",
+         "w": "lenyap",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0609",
+         "w": "jenuh",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0610",
+         "w": "berbingkai",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        },
+        {
+         "id": "ML-G3-0611",
+         "w": "epilog",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1749"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Bangkitnya Negaraku!",
+       "hlm": "27–30",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0612",
+         "w": "air jernih ikannya jinak",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1991"
+        },
+        {
+         "id": "ML-G3-0613",
+         "w": "sekali air bah, sekali pantai berubah",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1991"
+        },
+        {
+         "id": "ML-G3-0614",
+         "w": "asal ditugal, adalah benih",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 1991"
+        },
+        {
+         "id": "ML-G3-0615",
+         "w": "pemangkin",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2005"
+        },
+        {
+         "id": "ML-G3-0616",
+         "w": "meruncing",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2005"
+        },
+        {
+         "id": "ML-G3-0617",
+         "w": "akar umbi",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2005"
+        },
+        {
+         "id": "ML-G3-0618",
+         "w": "hak asasi",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2005"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Sinar Harapan",
+       "hlm": "31–35",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0619",
+         "w": "wacana",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2212"
+        },
+        {
+         "id": "ML-G3-0620",
+         "w": "paralelisme",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2212"
+        },
+        {
+         "id": "ML-G3-0621",
+         "w": "rumah setinggan",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2212"
+        },
+        {
+         "id": "ML-G3-0622",
+         "w": "pembetungan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2212"
+        },
+        {
+         "id": "ML-G3-0623",
+         "w": "kumbahan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2212"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Unit 3",
+     "buku": "4",
+     "tajuk": "Takkan Melayu Hilang Di DUnia",
+     "components": [
+      {
+       "component": "Pembuka Bicara",
+       "hlm": "38 & 39",
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0624",
+         "w": "penghijrahan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2759"
+        },
+        {
+         "id": "ML-G3-0625",
+         "w": "diaspora",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2759"
+        },
+        {
+         "id": "ML-G3-0626",
+         "w": "jati diri",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2759"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 1: Dendang Perantau",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0627",
+         "w": "berhijrah",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2880"
+        },
+        {
+         "id": "ML-G3-0628",
+         "w": "jawatan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2880"
+        },
+        {
+         "id": "ML-G3-0629",
+         "w": "pelosok",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2880"
+        },
+        {
+         "id": "ML-G3-0630",
+         "w": "berdagang",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2880"
+        },
+        {
+         "id": "ML-G3-0631",
+         "w": "kerabat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 2880"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 2: Melayu Di Mana-mana Sahaja",
+       "hlm": null,
+       "mahir_bahasa": null,
+       "words": [
+        {
+         "id": "ML-G3-0632",
+         "w": "ke mana tumpah kuah kalau tidak ke nasi",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3009"
+        },
+        {
+         "id": "ML-G3-0633",
+         "w": "bulat air kerana pembetung, bulat manusia kerana muafakat",
+         "jenis": "peribahasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3009"
+        },
+        {
+         "id": "ML-G3-0634",
+         "w": "mewakili",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3020"
+        },
+        {
+         "id": "ML-G3-0635",
+         "w": "keturunan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3020"
+        },
+        {
+         "id": "ML-G3-0636",
+         "w": "persada",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3020"
+        },
+        {
+         "id": "ML-G3-0637",
+         "w": "pembetung",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3020"
+        },
+        {
+         "id": "ML-G3-0638",
+         "w": "muafakat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3020"
+        },
+        {
+         "id": "ML-G3-0639",
+         "w": "majmuk",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3020"
+        }
+       ]
+      },
+      {
+       "component": "Bahagian 3: Anak Melayukah Aku",
+       "hlm": null,
+       "mahir_bahasa": "Kesilapan Bahasa",
+       "words": [
+        {
+         "id": "ML-G3-0640",
+         "w": "demokrasi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        },
+        {
+         "id": "ML-G3-0641",
+         "w": "menggelarkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        },
+        {
+         "id": "ML-G3-0642",
+         "w": "mistik",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        },
+        {
+         "id": "ML-G3-0643",
+         "w": "tahyul",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        },
+        {
+         "id": "ML-G3-0644",
+         "w": "khurafat",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        },
+        {
+         "id": "ML-G3-0645",
+         "w": "kekhuatiran",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        },
+        {
+         "id": "ML-G3-0646",
+         "w": "dititikberatkan",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        },
+        {
+         "id": "ML-G3-0647",
+         "w": "mengadaptasi",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        },
+        {
+         "id": "ML-G3-0648",
+         "w": "kolot",
+         "jenis": "kata",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        },
+        {
+         "id": "ML-G3-0649",
+         "w": "adat resam",
+         "jenis": "frasa",
+         "sumber": "Panduan Guru EXP JATi 4 Unit 1-3 OPAL, baris 3256"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
