@@ -25,37 +25,43 @@
          "id": "ML-G1-0001",
          "w": "tali kasut",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735",
+         "en": "shoelace"
         },
         {
          "id": "ML-G1-0002",
          "w": "ketupat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735",
+         "en": "rice dumpling in woven palm leaves"
         },
         {
          "id": "ML-G1-0003",
          "w": "tikar",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735",
+         "en": "mat"
         },
         {
          "id": "ML-G1-0004",
          "w": "gelang persahabatan",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735",
+         "en": "friendship bracelet"
         },
         {
          "id": "ML-G1-0005",
          "w": "beg",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735",
+         "en": "bag"
         },
         {
          "id": "ML-G1-0006",
          "w": "bakul",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 735",
+         "en": "basket"
         }
        ]
       },
@@ -68,13 +74,15 @@
          "id": "ML-G1-0007",
          "w": "santun",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 889"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 889",
+         "en": "polite; courteous"
         },
         {
          "id": "ML-G1-0008",
          "w": "jujur 3",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 889"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 889",
+         "en": "honest"
         }
        ]
       },
@@ -87,79 +95,92 @@
          "id": "ML-G1-0009",
          "w": "bersatu teguh, bercerai roboh",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "united we stand, divided we fall"
         },
         {
          "id": "ML-G1-0010",
          "w": "utas",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "strand (classifier for strings)"
         },
         {
          "id": "ML-G1-0011",
          "w": "santun",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "polite; courteous"
         },
         {
          "id": "ML-G1-0012",
          "w": "jujur",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "honest"
         },
         {
          "id": "ML-G1-0013",
          "w": "anyaman",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "weaving"
         },
         {
          "id": "ML-G1-0014",
          "w": "kraf tangan",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "handicraft"
         },
         {
          "id": "ML-G1-0015",
          "w": "kelongsong",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "casing; wrapper"
         },
         {
          "id": "ML-G1-0016",
          "w": "simbol",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "symbol"
         },
         {
          "id": "ML-G1-0017",
          "w": "erat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "close; tight"
         },
         {
          "id": "ML-G1-0018",
          "w": "bertolak ansur",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "to compromise; tolerant"
         },
         {
          "id": "ML-G1-0019",
          "w": "bersatu padu",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "united"
         },
         {
          "id": "ML-G1-0020",
          "w": "utuh",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "intact; solid"
         },
         {
          "id": "ML-G1-0021",
          "w": "bak",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1038",
+         "en": "like; as"
         }
        ]
       }
@@ -179,49 +200,57 @@
          "id": "ML-G1-0022",
          "w": "acara",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595",
+         "en": "event; programme"
         },
         {
          "id": "ML-G1-0023",
          "w": "rasmi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595",
+         "en": "official; formal"
         },
         {
          "id": "ML-G1-0024",
          "w": "kasual",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595",
+         "en": "casual"
         },
         {
          "id": "ML-G1-0025",
          "w": "majlis",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595",
+         "en": "ceremony; function"
         },
         {
          "id": "ML-G1-0026",
          "w": "sesuai",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595",
+         "en": "suitable"
         },
         {
          "id": "ML-G1-0027",
          "w": "pakaian",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595",
+         "en": "clothing"
         },
         {
          "id": "ML-G1-0028",
          "w": "seragam",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595",
+         "en": "uniform"
         },
         {
          "id": "ML-G1-0029",
          "w": "penampilan dan hantaran (media sosial)",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1595",
+         "en": "appearance and posts (social media)"
         }
        ]
       },
@@ -234,7 +263,8 @@
          "id": "ML-G1-0030",
          "w": "penampilan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1730"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1730",
+         "en": "appearance"
         }
        ]
       },
@@ -247,31 +277,36 @@
          "id": "ML-G1-0031",
          "w": "hantaran",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858",
+         "en": "post (social media)"
         },
         {
          "id": "ML-G1-0032",
          "w": "prihatin",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858",
+         "en": "caring; concerned"
         },
         {
          "id": "ML-G1-0033",
          "w": "pergerakan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858",
+         "en": "movement"
         },
         {
          "id": "ML-G1-0034",
          "w": "cedera",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858",
+         "en": "injured"
         },
         {
          "id": "ML-G1-0035",
          "w": "mencengkam",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 1858",
+         "en": "to grip; to grip tightly"
         }
        ]
       },
@@ -284,13 +319,15 @@
          "id": "ML-G1-0036",
          "w": "layak",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2055"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2055",
+         "en": "eligible; qualified"
         },
         {
          "id": "ML-G1-0037",
          "w": "serkap jarang",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2055"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2055",
+         "en": "a wild guess"
         }
        ]
       }
@@ -310,19 +347,22 @@
          "id": "ML-G1-0038",
          "w": "bekalan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2345"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2345",
+         "en": "supplies; provisions"
         },
         {
          "id": "ML-G1-0039",
          "w": "peta",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2345"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2345",
+         "en": "map"
         },
         {
          "id": "ML-G1-0040",
          "w": "lampu suluh",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2345"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2345",
+         "en": "torchlight"
         }
        ]
       },
@@ -335,43 +375,50 @@
          "id": "ML-G1-0041",
          "w": "pengalaman",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515",
+         "en": "experience"
         },
         {
          "id": "ML-G1-0042",
          "w": "girang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515",
+         "en": "joyful"
         },
         {
          "id": "ML-G1-0043",
          "w": "jemu",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515",
+         "en": "bored; fed up"
         },
         {
          "id": "ML-G1-0044",
          "w": "kemahiran",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515",
+         "en": "skill"
         },
         {
          "id": "ML-G1-0045",
          "w": "minat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515",
+         "en": "interest"
         },
         {
          "id": "ML-G1-0046",
          "w": "manfaat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515",
+         "en": "benefit"
         },
         {
          "id": "ML-G1-0047",
          "w": "teruja",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2515",
+         "en": "excited"
         }
        ]
       },
@@ -384,13 +431,15 @@
          "id": "ML-G1-0048",
          "w": "dilema",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2635"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2635",
+         "en": "dilemma"
         },
         {
          "id": "ML-G1-0049",
          "w": "pertimbangan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2635"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2635",
+         "en": "consideration"
         }
        ]
       },
@@ -403,31 +452,36 @@
          "id": "ML-G1-0050",
          "w": "saranan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778",
+         "en": "suggestion"
         },
         {
          "id": "ML-G1-0051",
          "w": "niat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778",
+         "en": "intention"
         },
         {
          "id": "ML-G1-0052",
          "w": "alah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778",
+         "en": "defeated; overcome"
         },
         {
          "id": "ML-G1-0053",
          "w": "bisa",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778",
+         "en": "venom; poisonous"
         },
         {
          "id": "ML-G1-0054",
          "w": "tegal",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 2778",
+         "en": "because"
         }
        ]
       }
@@ -447,31 +501,36 @@
          "id": "ML-G1-0055",
          "w": "minat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122",
+         "en": "interest"
         },
         {
          "id": "ML-G1-0056",
          "w": "rentak",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122",
+         "en": "rhythm; beat"
         },
         {
          "id": "ML-G1-0057",
          "w": "pilihan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122",
+         "en": "choice"
         },
         {
          "id": "ML-G1-0058",
          "w": "rancak",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122",
+         "en": "lively"
         },
         {
          "id": "ML-G1-0059",
          "w": "pelbagai",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3122",
+         "en": "various"
         }
        ]
       },
@@ -484,19 +543,22 @@
          "id": "ML-G1-0060",
          "w": "cita rasa",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3228"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3228",
+         "en": "taste; preference"
         },
         {
          "id": "ML-G1-0061",
          "w": "artis",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3228"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3228",
+         "en": "artiste"
         },
         {
          "id": "ML-G1-0062",
          "w": "lirik",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3228"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3228",
+         "en": "lyrics"
         }
        ]
       },
@@ -509,25 +571,29 @@
          "id": "ML-G1-0063",
          "w": "rentak",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3362"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3362",
+         "en": "rhythm; beat"
         },
         {
          "id": "ML-G1-0064",
          "w": "ceria",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3362"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3362",
+         "en": "cheerful"
         },
         {
          "id": "ML-G1-0065",
          "w": "kacak",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3362"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3362",
+         "en": "handsome"
         },
         {
          "id": "ML-G1-0066",
          "w": "bertenaga",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3362"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3362",
+         "en": "energetic"
         }
        ]
       },
@@ -540,19 +606,22 @@
          "id": "ML-G1-0067",
          "w": "kontemporari",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3521"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3521",
+         "en": "contemporary"
         },
         {
          "id": "ML-G1-0068",
          "w": "nona",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3521"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3521",
+         "en": "young lady"
         },
         {
          "id": "ML-G1-0069",
          "w": "jolok",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3521"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 3521",
+         "en": "to poke down (with a pole)"
         }
        ]
       }
@@ -572,13 +641,15 @@
          "id": "ML-G1-0070",
          "w": "alah bisa, tegal biasa",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 1A NT 180621, baris 623"
+         "sumber": "Panduan Guru JATi 1A NT 180621, baris 623",
+         "en": "hard things become easy with practice"
         },
         {
          "id": "ML-G1-0116",
          "w": "ada kerak, adalah nasi",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru NT 1B 110621, baris 582"
+         "sumber": "Panduan Guru NT 1B 110621, baris 582",
+         "en": "there is no smoke without fire"
         }
        ]
       }
@@ -598,31 +669,36 @@
          "id": "ML-G1-0071",
          "w": "pesta",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 688"
+         "sumber": "Panduan Guru NT 1B 110621, baris 688",
+         "en": "festival; party"
         },
         {
          "id": "ML-G1-0072",
          "w": "seronok",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 688"
+         "sumber": "Panduan Guru NT 1B 110621, baris 688",
+         "en": "fun; enjoyable"
         },
         {
          "id": "ML-G1-0073",
          "w": "teruja",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 688"
+         "sumber": "Panduan Guru NT 1B 110621, baris 688",
+         "en": "excited"
         },
         {
          "id": "ML-G1-0074",
          "w": "mengeratkan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 688"
+         "sumber": "Panduan Guru NT 1B 110621, baris 688",
+         "en": "to strengthen (ties)"
         },
         {
          "id": "ML-G1-0075",
          "w": "hubungan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 688"
+         "sumber": "Panduan Guru NT 1B 110621, baris 688",
+         "en": "relationship"
         }
        ]
       },
@@ -635,7 +711,8 @@
          "id": "ML-G1-0076",
          "w": "kelim",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 757"
+         "sumber": "Panduan Guru NT 1B 110621, baris 757",
+         "en": "hem"
         }
        ]
       },
@@ -648,13 +725,15 @@
          "id": "ML-G1-0077",
          "w": "bersara",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 859"
+         "sumber": "Panduan Guru NT 1B 110621, baris 859",
+         "en": "to retire"
         },
         {
          "id": "ML-G1-0078",
          "w": "tersentak",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 859"
+         "sumber": "Panduan Guru NT 1B 110621, baris 859",
+         "en": "startled"
         }
        ]
       },
@@ -667,13 +746,15 @@
          "id": "ML-G1-0079",
          "w": "mendermakan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 981"
+         "sumber": "Panduan Guru NT 1B 110621, baris 981",
+         "en": "to donate"
         },
         {
          "id": "ML-G1-0080",
          "w": "warga emas",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT 1B 110621, baris 981"
+         "sumber": "Panduan Guru NT 1B 110621, baris 981",
+         "en": "senior citizens"
         }
        ]
       }
@@ -693,13 +774,15 @@
          "id": "ML-G1-0081",
          "w": "slanga",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1314"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1314",
+         "en": "slang"
         },
         {
          "id": "ML-G1-0082",
          "w": "santai",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1314"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1314",
+         "en": "relaxed; leisurely"
         }
        ]
       },
@@ -712,25 +795,29 @@
          "id": "ML-G1-0083",
          "w": "cekap",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1583"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1583",
+         "en": "efficient"
         },
         {
          "id": "ML-G1-0084",
          "w": "bertaraf dunia",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1583"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1583",
+         "en": "world-class"
         },
         {
          "id": "ML-G1-0085",
          "w": "pesat",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1583"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1583",
+         "en": "rapid"
         },
         {
          "id": "ML-G1-0086",
          "w": "ikon",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1583"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1583",
+         "en": "icon"
         }
        ]
       }
@@ -750,25 +837,29 @@
          "id": "ML-G1-0087",
          "w": "bangkit",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1950"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1950",
+         "en": "to rise"
         },
         {
          "id": "ML-G1-0088",
          "w": "berusaha",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1950"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1950",
+         "en": "to strive"
         },
         {
          "id": "ML-G1-0089",
          "w": "kuat semangat",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1950"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1950",
+         "en": "strong-spirited"
         },
         {
          "id": "ML-G1-0090",
          "w": "jangan putus asa",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT 1B 110621, baris 1950"
+         "sumber": "Panduan Guru NT 1B 110621, baris 1950",
+         "en": "do not give up"
         }
        ]
       },
@@ -781,13 +872,15 @@
          "id": "ML-G1-0091",
          "w": "luahan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2003"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2003",
+         "en": "expression (of feelings)"
         },
         {
          "id": "ML-G1-0092",
          "w": "bingit",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2003"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2003",
+         "en": "deafening; ear-splitting"
         }
        ]
       },
@@ -800,13 +893,15 @@
          "id": "ML-G1-0093",
          "w": "tertekan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2069"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2069",
+         "en": "stressed"
         },
         {
          "id": "ML-G1-0094",
          "w": "menangani",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2069"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2069",
+         "en": "to handle; to tackle"
         }
        ]
       },
@@ -819,25 +914,29 @@
          "id": "ML-G1-0095",
          "w": "runsing",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2215"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2215",
+         "en": "worried"
         },
         {
          "id": "ML-G1-0096",
          "w": "berbincang",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2215"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2215",
+         "en": "to discuss"
         },
         {
          "id": "ML-G1-0097",
          "w": "berdaya bingkas",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2215"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2215",
+         "en": "resilient"
         },
         {
          "id": "ML-G1-0098",
          "w": "tangkas",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2215"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2215",
+         "en": "agile; nimble"
         }
        ]
       }
@@ -857,25 +956,29 @@
          "id": "ML-G1-0099",
          "w": "terbelit",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2449"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2449",
+         "en": "entangled"
         },
         {
          "id": "ML-G1-0100",
          "w": "dikitar semula",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2449"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2449",
+         "en": "recycled"
         },
         {
          "id": "ML-G1-0101",
          "w": "jerebu",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2449"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2449",
+         "en": "haze"
         },
         {
          "id": "ML-G1-0102",
          "w": "diguna semula",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2449"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2449",
+         "en": "reused"
         }
        ]
       },
@@ -888,31 +991,36 @@
          "id": "ML-G1-0103",
          "w": "pempengaruh",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2518"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2518",
+         "en": "influencer"
         },
         {
          "id": "ML-G1-0104",
          "w": "menghasilkan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2518"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2518",
+         "en": "to produce"
         },
         {
          "id": "ML-G1-0105",
          "w": "rancak",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2518"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2518",
+         "en": "lively"
         },
         {
          "id": "ML-G1-0106",
          "w": "kesan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2518"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2518",
+         "en": "effect; impact"
         },
         {
          "id": "ML-G1-0107",
          "w": "keracunan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2518"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2518",
+         "en": "poisoning"
         }
        ]
       },
@@ -925,31 +1033,36 @@
          "id": "ML-G1-0108",
          "w": "barang terpakai",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2680"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2680",
+         "en": "used goods"
         },
         {
          "id": "ML-G1-0109",
          "w": "usaha",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2680"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2680",
+         "en": "effort"
         },
         {
          "id": "ML-G1-0110",
          "w": "memelihara",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2680"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2680",
+         "en": "to preserve; to look after"
         },
         {
          "id": "ML-G1-0111",
          "w": "dihasilkan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2680"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2680",
+         "en": "produced"
         },
         {
          "id": "ML-G1-0112",
          "w": "tertarik",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2680"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2680",
+         "en": "attracted; interested"
         }
        ]
       },
@@ -962,19 +1075,22 @@
          "id": "ML-G1-0113",
          "w": "jenama",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2785"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2785",
+         "en": "brand"
         },
         {
          "id": "ML-G1-0114",
          "w": "peranan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2785"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2785",
+         "en": "role"
         },
         {
          "id": "ML-G1-0115",
          "w": "reruai",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT 1B 110621, baris 2785"
+         "sumber": "Panduan Guru NT 1B 110621, baris 2785",
+         "en": "booth; stall"
         }
        ]
       }
@@ -999,37 +1115,43 @@
          "id": "ML-G1-0117",
          "w": "belajar",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684",
+         "en": "to learn; to study"
         },
         {
          "id": "ML-G1-0118",
          "w": "bermain",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684",
+         "en": "to play"
         },
         {
          "id": "ML-G1-0119",
          "w": "asyik",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684",
+         "en": "engrossed"
         },
         {
          "id": "ML-G1-0120",
          "w": "seronok",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684",
+         "en": "fun; enjoyable"
         },
         {
          "id": "ML-G1-0121",
          "w": "berehat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684",
+         "en": "to rest"
         },
         {
          "id": "ML-G1-0122",
          "w": "suka",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 684",
+         "en": "to like"
         }
        ]
       },
@@ -1042,19 +1164,22 @@
          "id": "ML-G1-0123",
          "w": "menyertai",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 743"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 743",
+         "en": "to join; to take part"
         },
         {
          "id": "ML-G1-0124",
          "w": "senggang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 743"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 743",
+         "en": "free; leisure (time)"
         },
         {
          "id": "ML-G1-0125",
          "w": "nekad",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 743"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 743",
+         "en": "determined"
         }
        ]
       },
@@ -1067,25 +1192,29 @@
          "id": "ML-G1-0126",
          "w": "fobia",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 816"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 816",
+         "en": "phobia"
         },
         {
          "id": "ML-G1-0127",
          "w": "lengkap",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 816"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 816",
+         "en": "complete"
         },
         {
          "id": "ML-G1-0128",
          "w": "dayung",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 816"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 816",
+         "en": "paddle; oar"
         },
         {
          "id": "ML-G1-0129",
          "w": "jaket keselamatan",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 816"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 816",
+         "en": "life jacket"
         }
        ]
       },
@@ -1098,37 +1227,43 @@
          "id": "ML-G1-0130",
          "w": "jurulatih",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903",
+         "en": "coach; trainer"
         },
         {
          "id": "ML-G1-0131",
          "w": "gementar",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903",
+         "en": "nervous; trembling"
         },
         {
          "id": "ML-G1-0132",
          "w": "sengat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903",
+         "en": "sting"
         },
         {
          "id": "ML-G1-0133",
          "w": "bisa",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903",
+         "en": "venom; poisonous"
         },
         {
          "id": "ML-G1-0134",
          "w": "lelah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903",
+         "en": "exhausted"
         },
         {
          "id": "ML-G1-0135",
          "w": "gugur",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 903",
+         "en": "to fall; to drop out"
         }
        ]
       }
@@ -1148,19 +1283,22 @@
          "id": "ML-G1-0136",
          "w": "cergas",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1135"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1135",
+         "en": "fit; active"
         },
         {
          "id": "ML-G1-0137",
          "w": "cerdas",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1135"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1135",
+         "en": "intelligent; bright"
         },
         {
          "id": "ML-G1-0138",
          "w": "sihat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1135"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1135",
+         "en": "healthy"
         }
        ]
       },
@@ -1173,19 +1311,22 @@
          "id": "ML-G1-0139",
          "w": "mengerang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1202"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1202",
+         "en": "to groan"
         },
         {
          "id": "ML-G1-0140",
          "w": "kejang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1202"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1202",
+         "en": "cramp"
         },
         {
          "id": "ML-G1-0141",
          "w": "berpada-pada",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1202"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1202",
+         "en": "in moderation"
         }
        ]
       },
@@ -1198,37 +1339,43 @@
          "id": "ML-G1-0142",
          "w": "sembarangan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300",
+         "en": "carelessly; indiscriminately"
         },
         {
          "id": "ML-G1-0143",
          "w": "jenama",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300",
+         "en": "brand"
         },
         {
          "id": "ML-G1-0144",
          "w": "akuan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300",
+         "en": "declaration; pledge"
         },
         {
          "id": "ML-G1-0145",
          "w": "pemakanan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300",
+         "en": "diet; nutrition"
         },
         {
          "id": "ML-G1-0146",
          "w": "ramuan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300",
+         "en": "ingredients"
         },
         {
          "id": "ML-G1-0147",
          "w": "luput",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1300",
+         "en": "expired"
         }
        ]
       },
@@ -1241,13 +1388,15 @@
          "id": "ML-G1-0148",
          "w": "kesejahteraan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1469"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1469",
+         "en": "well-being"
         },
         {
          "id": "ML-G1-0149",
          "w": "sesisir",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1469"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1469",
+         "en": "a hand (of bananas)"
         }
        ]
       }
@@ -1267,7 +1416,8 @@
          "id": "ML-G1-0150",
          "w": "kagum",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1834"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 1834",
+         "en": "amazed; in awe"
         }
        ]
       },
@@ -1280,19 +1430,22 @@
          "id": "ML-G1-0151",
          "w": "tekad",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2036"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2036",
+         "en": "determination"
         },
         {
          "id": "ML-G1-0152",
          "w": "rakit",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2036"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2036",
+         "en": "raft"
         },
         {
          "id": "ML-G1-0153",
          "w": "hulu",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2036"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2036",
+         "en": "upstream; upper reaches"
         }
        ]
       },
@@ -1305,13 +1458,15 @@
          "id": "ML-G1-0154",
          "w": "melaporkan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2133"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2133",
+         "en": "to report"
         },
         {
          "id": "ML-G1-0155",
          "w": "mesyuarat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2133"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2133",
+         "en": "meeting"
         }
        ]
       }
@@ -1331,19 +1486,22 @@
          "id": "ML-G1-0156",
          "w": "terjun lelabah",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2389"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2389",
+         "en": "abseiling"
         },
         {
          "id": "ML-G1-0157",
          "w": "menyelam",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2389"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2389",
+         "en": "to dive"
         },
         {
          "id": "ML-G1-0158",
          "w": "berakit",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2389"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2389",
+         "en": "to go rafting"
         }
        ]
       },
@@ -1356,13 +1514,15 @@
          "id": "ML-G1-0159",
          "w": "tinjauan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2454"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2454",
+         "en": "survey"
         },
         {
          "id": "ML-G1-0160",
          "w": "merantau",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2454"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2454",
+         "en": "to venture abroad"
         }
        ]
       },
@@ -1375,67 +1535,78 @@
          "id": "ML-G1-0161",
          "w": "Jauh di Mata Dekat di Hati",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "far away yet always close to one's heart"
         },
         {
          "id": "ML-G1-0162",
          "w": "Seperti anjing dengan kucing",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "always quarrelling; never getting along"
         },
         {
          "id": "ML-G1-0163",
          "w": "kelasi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "sailor"
         },
         {
          "id": "ML-G1-0164",
          "w": "memerang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "otter"
         },
         {
          "id": "ML-G1-0165",
          "w": "diceroboh",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "intruded; trespassed"
         },
         {
          "id": "ML-G1-0166",
          "w": "menjamin",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "to guarantee"
         },
         {
          "id": "ML-G1-0167",
          "w": "pahat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "chisel"
         },
         {
          "id": "ML-G1-0168",
          "w": "pemukul",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "mallet; beater"
         },
         {
          "id": "ML-G1-0169",
          "w": "keras hati",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "stubborn"
         },
         {
          "id": "ML-G1-0170",
          "w": "jengkel",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "annoyed"
         },
         {
          "id": "ML-G1-0171",
          "w": "bertolak ansur",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 2703",
+         "en": "to compromise; tolerant"
         }
        ]
       }
@@ -1455,7 +1626,8 @@
          "id": "ML-G1-0172",
          "w": "Hendak seribu daya tak hendak seribu dalih",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 582"
+         "sumber": "Panduan Guru JATi 2A Normal Teknikal 211221, baris 582",
+         "en": "the willing find a way; the unwilling find excuses"
         },
         {
          "id": "ML-G1-0221",
@@ -1481,13 +1653,15 @@
          "id": "ML-G1-0173",
          "w": "identiti",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 724"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 724",
+         "en": "identity"
         },
         {
          "id": "ML-G1-0174",
          "w": "ciri-ciri",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 724"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 724",
+         "en": "characteristics"
         }
        ]
       },
@@ -1500,7 +1674,8 @@
          "id": "ML-G1-0175",
          "w": "pencipta kandungan",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 821"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 821",
+         "en": "content creator"
         }
        ]
       }
@@ -1520,67 +1695,78 @@
          "id": "ML-G1-0176",
          "w": "tanggungjawab",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "responsibility"
         },
         {
          "id": "ML-G1-0177",
          "w": "dibuktikan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "proven"
         },
         {
          "id": "ML-G1-0178",
          "w": "kebajikan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "welfare"
         },
         {
          "id": "ML-G1-0179",
          "w": "mengharukan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "touching; moving"
         },
         {
          "id": "ML-G1-0180",
          "w": "menyeksa batin",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "to torment one's soul"
         },
         {
          "id": "ML-G1-0181",
          "w": "berundur",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "to retreat; to withdraw"
         },
         {
          "id": "ML-G1-0182",
          "w": "rimbunan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "thicket; dense foliage"
         },
         {
          "id": "ML-G1-0183",
          "w": "bersemarak",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "to blaze; to flourish"
         },
         {
          "id": "ML-G1-0184",
          "w": "celah-celah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "gaps; crevices"
         },
         {
          "id": "ML-G1-0185",
          "w": "mengintai",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "to peek"
         },
         {
          "id": "ML-G1-0186",
          "w": "gelagat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1296",
+         "en": "behaviour; antics"
         }
        ]
       },
@@ -1593,43 +1779,50 @@
          "id": "ML-G1-0187",
          "w": "berleter",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514",
+         "en": "to nag"
         },
         {
          "id": "ML-G1-0188",
          "w": "leka",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514",
+         "en": "engrossed; distracted"
         },
         {
          "id": "ML-G1-0189",
          "w": "cekal hati",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514",
+         "en": "steadfast; resolute"
         },
         {
          "id": "ML-G1-0190",
          "w": "sokongan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514",
+         "en": "support"
         },
         {
          "id": "ML-G1-0191",
          "w": "dedikasi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514",
+         "en": "dedication"
         },
         {
          "id": "ML-G1-0192",
          "w": "kemaruk",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514",
+         "en": "craze; obsessed"
         },
         {
          "id": "ML-G1-0193",
          "w": "joran",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 1514",
+         "en": "fishing rod"
         }
        ]
       }
@@ -1649,25 +1842,29 @@
          "id": "ML-G1-0194",
          "w": "kemahiran",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2004"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2004",
+         "en": "skill"
         },
         {
          "id": "ML-G1-0195",
          "w": "berdikari",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2004"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2004",
+         "en": "independent; self-reliant"
         },
         {
          "id": "ML-G1-0196",
          "w": "sayap",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2004"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2004",
+         "en": "wing"
         },
         {
          "id": "ML-G1-0197",
          "w": "bidang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2004"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2004",
+         "en": "field; area"
         }
        ]
       },
@@ -1680,25 +1877,29 @@
          "id": "ML-G1-0198",
          "w": "wawancara",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2125"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2125",
+         "en": "interview"
         },
         {
          "id": "ML-G1-0199",
          "w": "berdwibahasa",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2125"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2125",
+         "en": "bilingual"
         },
         {
          "id": "ML-G1-0200",
          "w": "manfaatkan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2125"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2125",
+         "en": "to make use of"
         },
         {
          "id": "ML-G1-0201",
          "w": "naik taraf",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2125"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2125",
+         "en": "to upgrade"
         }
        ]
       }
@@ -1718,49 +1919,57 @@
          "id": "ML-G1-0202",
          "w": "aspirasi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535",
+         "en": "aspiration"
         },
         {
          "id": "ML-G1-0203",
          "w": "perca",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535",
+         "en": "fabric scraps"
         },
         {
          "id": "ML-G1-0204",
          "w": "mustahil",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535",
+         "en": "impossible"
         },
         {
          "id": "ML-G1-0205",
          "w": "berbakat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535",
+         "en": "talented"
         },
         {
          "id": "ML-G1-0206",
          "w": "bersemangat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535",
+         "en": "enthusiastic; spirited"
         },
         {
          "id": "ML-G1-0207",
          "w": "mengata",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535",
+         "en": "to badmouth"
         },
         {
          "id": "ML-G1-0208",
          "w": "kecil hati",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535",
+         "en": "hurt; offended"
         },
         {
          "id": "ML-G1-0209",
          "w": "tempahan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2535",
+         "en": "order; booking"
         }
        ]
       },
@@ -1773,43 +1982,50 @@
          "id": "ML-G1-0210",
          "w": "kebolehan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683",
+         "en": "ability"
         },
         {
          "id": "ML-G1-0211",
          "w": "tabiat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683",
+         "en": "habit"
         },
         {
          "id": "ML-G1-0212",
          "w": "menyerah kalah",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683",
+         "en": "to give up; to surrender"
         },
         {
          "id": "ML-G1-0213",
          "w": "menjadi kenyataan",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683",
+         "en": "to come true"
         },
         {
          "id": "ML-G1-0214",
          "w": "kelebihan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683",
+         "en": "advantage; strength"
         },
         {
          "id": "ML-G1-0215",
          "w": "kekurangan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683",
+         "en": "shortcoming; weakness"
         },
         {
          "id": "ML-G1-0216",
          "w": "berkembang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2683",
+         "en": "to develop; to grow"
         }
        ]
       },
@@ -1822,25 +2038,29 @@
          "id": "ML-G1-0217",
          "w": "rumuskan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2804"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2804",
+         "en": "to summarise"
         },
         {
          "id": "ML-G1-0218",
          "w": "berkaitan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2804"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2804",
+         "en": "related"
         },
         {
          "id": "ML-G1-0219",
          "w": "demonstrasi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2804"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2804",
+         "en": "demonstration"
         },
         {
          "id": "ML-G1-0220",
          "w": "keupayaan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2804"
+         "sumber": "Panduan Guru JATi 2B NT 240622, baris 2804",
+         "en": "capability"
         }
        ]
       }
@@ -1865,55 +2085,64 @@
          "id": "ML-G1-0222",
          "w": "cakap siang pandang-pandang, cakap malam dengar-dengar",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 848"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 848",
+         "en": "be careful what you say; others may be listening"
         },
         {
          "id": "ML-G1-0223",
          "w": "bebas bersuara",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858",
+         "en": "freedom of speech"
         },
         {
          "id": "ML-G1-0224",
          "w": "disalahgunakan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858",
+         "en": "misused; abused"
         },
         {
          "id": "ML-G1-0225",
          "w": "sewenang-wenang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858",
+         "en": "arbitrarily; recklessly"
         },
         {
          "id": "ML-G1-0226",
          "w": "matang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858",
+         "en": "mature"
         },
         {
          "id": "ML-G1-0227",
          "w": "wadah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858",
+         "en": "platform; medium"
         },
         {
          "id": "ML-G1-0228",
          "w": "imbas",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858",
+         "en": "to scan; to glance"
         },
         {
          "id": "ML-G1-0229",
          "w": "sembarangan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858",
+         "en": "carelessly; indiscriminately"
         },
         {
          "id": "ML-G1-0230",
          "w": "kewajipan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 858",
+         "en": "duty; obligation"
         }
        ]
       },
@@ -1926,31 +2155,36 @@
          "id": "ML-G1-0231",
          "w": "piawai",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007",
+         "en": "standard"
         },
         {
          "id": "ML-G1-0232",
          "w": "tuntutan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007",
+         "en": "demand; claim"
         },
         {
          "id": "ML-G1-0233",
          "w": "dibebani",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007",
+         "en": "burdened"
         },
         {
          "id": "ML-G1-0234",
          "w": "iktibar",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007",
+         "en": "lesson; moral"
         },
         {
          "id": "ML-G1-0235",
          "w": "jiplakan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1007",
+         "en": "plagiarism"
         }
        ]
       },
@@ -1963,103 +2197,120 @@
          "id": "ML-G1-0236",
          "w": "kebijaksana",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "wisdom"
         },
         {
          "id": "ML-G1-0237",
          "w": "akta",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "act (law)"
         },
         {
          "id": "ML-G1-0238",
          "w": "sara",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "to support; to sustain"
         },
         {
          "id": "ML-G1-0239",
          "w": "berkuat kuasa",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "to take effect"
         },
         {
          "id": "ML-G1-0240",
          "w": "tidak berupaya",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "unable; incapacitated"
         },
         {
          "id": "ML-G1-0241",
          "w": "disaman",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "fined; summoned"
         },
         {
          "id": "ML-G1-0242",
          "w": "abaikan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "to ignore; to neglect"
         },
         {
          "id": "ML-G1-0243",
          "w": "akhir hayat",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "end of life"
         },
         {
          "id": "ML-G1-0244",
          "w": "memburu",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "to hunt"
         },
         {
          "id": "ML-G1-0245",
          "w": "saban",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "every (e.g. every day)"
         },
         {
          "id": "ML-G1-0246",
          "w": "dinihari",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "early hours of the morning"
         },
         {
          "id": "ML-G1-0247",
          "w": "disingkir",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "expelled; removed"
         },
         {
          "id": "ML-G1-0248",
          "w": "menyayat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "heart-rending"
         },
         {
          "id": "ML-G1-0249",
          "w": "tusukan belati",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "stab of a dagger"
         },
         {
          "id": "ML-G1-0250",
          "w": "pedih",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "stinging pain"
         },
         {
          "id": "ML-G1-0251",
          "w": "robekan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "tear; rip"
         },
         {
          "id": "ML-G1-0252",
          "w": "menusuk",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1185",
+         "en": "to pierce"
         }
        ]
       }
@@ -2079,43 +2330,50 @@
          "id": "ML-G1-0253",
          "w": "ekspresi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761",
+         "en": "expression"
         },
         {
          "id": "ML-G1-0254",
          "w": "perasaan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761",
+         "en": "feelings"
         },
         {
          "id": "ML-G1-0255",
          "w": "bakat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761",
+         "en": "talent"
         },
         {
          "id": "ML-G1-0256",
          "w": "minat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761",
+         "en": "interest"
         },
         {
          "id": "ML-G1-0257",
          "w": "tembikar",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761",
+         "en": "pottery"
         },
         {
          "id": "ML-G1-0258",
          "w": "seni",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761",
+         "en": "art"
         },
         {
          "id": "ML-G1-0259",
          "w": "hobi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1761",
+         "en": "hobby"
         }
        ]
       },
@@ -2128,115 +2386,134 @@
          "id": "ML-G1-0260",
          "w": "gema",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "echo"
         },
         {
          "id": "ML-G1-0261",
          "w": "risalah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "pamphlet; leaflet"
         },
         {
          "id": "ML-G1-0262",
          "w": "kaitan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "connection; link"
         },
         {
          "id": "ML-G1-0263",
          "w": "menggubah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "to compose"
         },
         {
          "id": "ML-G1-0264",
          "w": "alunan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "melody; flow"
         },
         {
          "id": "ML-G1-0265",
          "w": "tersirat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "implied; hidden (meaning)"
         },
         {
          "id": "ML-G1-0266",
          "w": "hinaan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "insult"
         },
         {
          "id": "ML-G1-0267",
          "w": "berhak",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "entitled"
         },
         {
          "id": "ML-G1-0268",
          "w": "mewakili",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "to represent"
         },
         {
          "id": "ML-G1-0269",
          "w": "meluahkan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "to express (feelings)"
         },
         {
          "id": "ML-G1-0270",
          "w": "mengimbas",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "to recall; to scan"
         },
         {
          "id": "ML-G1-0271",
          "w": "rangkap",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "stanza"
         },
         {
          "id": "ML-G1-0272",
          "w": "jenaka",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "humour; joke"
         },
         {
          "id": "ML-G1-0273",
          "w": "pembayang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "foreshadowing lines (of a pantun)"
         },
         {
          "id": "ML-G1-0274",
          "w": "rangkul",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "to embrace"
         },
         {
          "id": "ML-G1-0275",
          "w": "paku",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "nail; fern"
         },
         {
          "id": "ML-G1-0276",
          "w": "upih",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "areca palm sheath"
         },
         {
          "id": "ML-G1-0277",
          "w": "seludang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "palm spathe"
         },
         {
          "id": "ML-G1-0278",
          "w": "laman",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 1826",
+         "en": "yard; web page"
         }
        ]
       },
@@ -2249,37 +2526,43 @@
          "id": "ML-G1-0279",
          "w": "selang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035",
+         "en": "interval; alternate"
         },
         {
          "id": "ML-G1-0280",
          "w": "memaparkan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035",
+         "en": "to display; to depict"
         },
         {
          "id": "ML-G1-0281",
          "w": "temu bual",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035",
+         "en": "interview"
         },
         {
          "id": "ML-G1-0282",
          "w": "inspirasi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035",
+         "en": "inspiration"
         },
         {
          "id": "ML-G1-0283",
          "w": "lirik",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035",
+         "en": "lyrics"
         },
         {
          "id": "ML-G1-0284",
          "w": "rima",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2035",
+         "en": "rhyme"
         }
        ]
       },
@@ -2292,37 +2575,43 @@
          "id": "ML-G1-0285",
          "w": "jauhari juga yang mengenal manikam",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2251"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2251",
+         "en": "only an expert can recognise true worth"
         },
         {
          "id": "ML-G1-0286",
          "w": "bak",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262",
+         "en": "like; as"
         },
         {
          "id": "ML-G1-0287",
          "w": "jauhari",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262",
+         "en": "jeweller; expert"
         },
         {
          "id": "ML-G1-0288",
          "w": "manikam",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262",
+         "en": "gem; jewel"
         },
         {
          "id": "ML-G1-0289",
          "w": "melestarikan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262",
+         "en": "to preserve; to sustain"
         },
         {
          "id": "ML-G1-0290",
          "w": "belia",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2262",
+         "en": "youth"
         }
        ]
       }
@@ -2342,37 +2631,43 @@
          "id": "ML-G1-0291",
          "w": "pencapaian",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744",
+         "en": "achievement"
         },
         {
          "id": "ML-G1-0292",
          "w": "pengasas",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744",
+         "en": "founder"
         },
         {
          "id": "ML-G1-0293",
          "w": "perintis",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744",
+         "en": "pioneer"
         },
         {
          "id": "ML-G1-0294",
          "w": "anugerah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744",
+         "en": "award"
         },
         {
          "id": "ML-G1-0295",
          "w": "laksamana",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744",
+         "en": "admiral"
         },
         {
          "id": "ML-G1-0296",
          "w": "personaliti",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2744",
+         "en": "personality"
         }
        ]
       },
@@ -2385,73 +2680,85 @@
          "id": "ML-G1-0297",
          "w": "menempatkan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "to place; to house"
         },
         {
          "id": "ML-G1-0298",
          "w": "rejimen",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "regiment"
         },
         {
          "id": "ML-G1-0299",
          "w": "tanah air",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "homeland"
         },
         {
          "id": "ML-G1-0300",
          "w": "gentar",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "afraid"
         },
         {
          "id": "ML-G1-0301",
          "w": "berjuang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "to fight; to struggle"
         },
         {
          "id": "ML-G1-0302",
          "w": "mati-matian",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "with all one's might"
         },
         {
          "id": "ML-G1-0303",
          "w": "perjuangan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "struggle"
         },
         {
          "id": "ML-G1-0304",
          "w": "sumbangan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "contribution"
         },
         {
          "id": "ML-G1-0305",
          "w": "dikenang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "remembered"
         },
         {
          "id": "ML-G1-0306",
          "w": "suri teladan",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "role model"
         },
         {
          "id": "ML-G1-0307",
          "w": "kemerdekaan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "independence"
         },
         {
          "id": "ML-G1-0308",
          "w": "perajurit",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2811",
+         "en": "soldier; warrior"
         }
        ]
       },
@@ -2464,37 +2771,43 @@
          "id": "ML-G1-0309",
          "w": "menceritakan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915",
+         "en": "to tell; to narrate"
         },
         {
          "id": "ML-G1-0310",
          "w": "dianugerahi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915",
+         "en": "awarded"
         },
         {
          "id": "ML-G1-0311",
          "w": "hologram",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915",
+         "en": "hologram"
         },
         {
          "id": "ML-G1-0312",
          "w": "dermawan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915",
+         "en": "philanthropist"
         },
         {
          "id": "ML-G1-0313",
          "w": "tokoh",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915",
+         "en": "prominent figure"
         },
         {
          "id": "ML-G1-0314",
          "w": "teladan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 2915",
+         "en": "example; model"
         }
        ]
       },
@@ -2507,97 +2820,113 @@
          "id": "ML-G1-0315",
          "w": "hidup kayu berbuah, hidup manusia biar berjasa",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3113"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3113",
+         "en": "one should live a life of service to others"
         },
         {
          "id": "ML-G1-0316",
          "w": "kagum",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "amazed; in awe"
         },
         {
          "id": "ML-G1-0317",
          "w": "mengeluh",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "to sigh; to complain"
         },
         {
          "id": "ML-G1-0318",
          "w": "rawatan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "treatment"
         },
         {
          "id": "ML-G1-0319",
          "w": "meraih",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "to achieve; to win"
         },
         {
          "id": "ML-G1-0320",
          "w": "kebajikan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "welfare"
         },
         {
          "id": "ML-G1-0321",
          "w": "mengharumkan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "to bring honour to"
         },
         {
          "id": "ML-G1-0322",
          "w": "bersara",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "to retire"
         },
         {
          "id": "ML-G1-0323",
          "w": "sukarela",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "voluntary"
         },
         {
          "id": "ML-G1-0324",
          "w": "mahasiswa",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "university student"
         },
         {
          "id": "ML-G1-0325",
          "w": "pensyarah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "lecturer"
         },
         {
          "id": "ML-G1-0326",
          "w": "mencanting",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "to draw batik with a canting"
         },
         {
          "id": "ML-G1-0327",
          "w": "membatik",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "to make batik"
         },
         {
          "id": "ML-G1-0328",
          "w": "nafkah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "livelihood"
         },
         {
          "id": "ML-G1-0329",
          "w": "tradisi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "tradition"
         },
         {
          "id": "ML-G1-0330",
          "w": "peninggalan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3125",
+         "en": "legacy; heritage"
         }
        ]
       }
@@ -2617,7 +2946,8 @@
          "id": "ML-G1-0331",
          "w": "orang kelainan upaya",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3628"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3628",
+         "en": "persons with disabilities"
         }
        ]
       },
@@ -2630,43 +2960,50 @@
          "id": "ML-G1-0332",
          "w": "runcit",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728",
+         "en": "retail; sundry"
         },
         {
          "id": "ML-G1-0333",
          "w": "perniagaan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728",
+         "en": "business"
         },
         {
          "id": "ML-G1-0334",
          "w": "berpatutan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728",
+         "en": "reasonable (price)"
         },
         {
          "id": "ML-G1-0335",
          "w": "menghidap",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728",
+         "en": "to suffer from (an illness)"
         },
         {
          "id": "ML-G1-0336",
          "w": "langgani",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728",
+         "en": "to subscribe"
         },
         {
          "id": "ML-G1-0337",
          "w": "cawangan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728",
+         "en": "branch"
         },
         {
          "id": "ML-G1-0338",
          "w": "dikelolakan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3728",
+         "en": "organised; managed"
         }
        ]
       },
@@ -2679,25 +3016,29 @@
          "id": "ML-G1-0339",
          "w": "impian",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3912"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3912",
+         "en": "dream"
         },
         {
          "id": "ML-G1-0340",
          "w": "prihatin",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3912"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3912",
+         "en": "caring; concerned"
         },
         {
          "id": "ML-G1-0341",
          "w": "diiktiraf",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3912"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3912",
+         "en": "recognised"
         },
         {
          "id": "ML-G1-0342",
          "w": "matlamat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3912"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 3912",
+         "en": "goal"
         }
        ]
       },
@@ -2710,61 +3051,71 @@
          "id": "ML-G1-0343",
          "w": "Berat sama dipikul, ringan sama dijinjing",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4062"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4062",
+         "en": "sharing both hardships and joys together"
         },
         {
          "id": "ML-G1-0344",
          "w": "peluang",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077",
+         "en": "opportunity"
         },
         {
          "id": "ML-G1-0345",
          "w": "urutan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077",
+         "en": "sequence; order"
         },
         {
          "id": "ML-G1-0346",
          "w": "merempat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077",
+         "en": "to live as a vagrant"
         },
         {
          "id": "ML-G1-0347",
          "w": "kenyataan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077",
+         "en": "statement; reality"
         },
         {
          "id": "ML-G1-0348",
          "w": "suram",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077",
+         "en": "gloomy"
         },
         {
          "id": "ML-G1-0349",
          "w": "resah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077",
+         "en": "restless; anxious"
         },
         {
          "id": "ML-G1-0350",
          "w": "terkebil-kebil",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077",
+         "en": "blinking in bewilderment"
         },
         {
          "id": "ML-G1-0351",
          "w": "mencengkam",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077",
+         "en": "to grip; to grip tightly"
         },
         {
          "id": "ML-G1-0352",
          "w": "malap",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4077",
+         "en": "dim"
         }
        ]
       }
@@ -2784,25 +3135,29 @@
          "id": "ML-G1-0353",
          "w": "Ilmu fizik",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4619"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4619",
+         "en": "physics"
         },
         {
          "id": "ML-G1-0354",
          "w": "canggih",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4619"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4619",
+         "en": "sophisticated; advanced"
         },
         {
          "id": "ML-G1-0355",
          "w": "makluk asing",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4619"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4619",
+         "en": "alien"
         },
         {
          "id": "ML-G1-0356",
          "w": "peralatan moden",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4619"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4619",
+         "en": "modern equipment"
         }
        ]
       },
@@ -2815,19 +3170,22 @@
          "id": "ML-G1-0357",
          "w": "meloloskan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4680"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4680",
+         "en": "to slip out; to escape"
         },
         {
          "id": "ML-G1-0358",
          "w": "ganjil",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4680"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4680",
+         "en": "strange; odd"
         },
         {
          "id": "ML-G1-0359",
          "w": "penemuan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4680"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4680",
+         "en": "discovery"
         }
        ]
       },
@@ -2840,49 +3198,57 @@
          "id": "ML-G1-0360",
          "w": "khabar jauh dengar-dengarkan, khabar dekat fikir-fikirkan",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4936"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4936",
+         "en": "think carefully about news before believing it"
         },
         {
          "id": "ML-G1-0361",
          "w": "kaku",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947",
+         "en": "stiff; rigid"
         },
         {
          "id": "ML-G1-0362",
          "w": "demesia",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947",
+         "en": "dementia"
         },
         {
          "id": "ML-G1-0363",
          "w": "urat nadi",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947",
+         "en": "artery; lifeline"
         },
         {
          "id": "ML-G1-0364",
          "w": "sekujur",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947",
+         "en": "whole (body)"
         },
         {
          "id": "ML-G1-0365",
          "w": "melaung-laung",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947",
+         "en": "to shout repeatedly"
         },
         {
          "id": "ML-G1-0366",
          "w": "dipapah",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947",
+         "en": "supported while walking"
         },
         {
          "id": "ML-G1-0367",
          "w": "diselebungi",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 4947",
+         "en": "shrouded; enveloped"
         }
        ]
       }
@@ -2902,43 +3268,50 @@
          "id": "ML-G1-0368",
          "w": "pandemik",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582",
+         "en": "pandemic"
         },
         {
          "id": "ML-G1-0369",
          "w": "melanda",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582",
+         "en": "to strike; to hit"
         },
         {
          "id": "ML-G1-0370",
          "w": "berpusu-pusu",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582",
+         "en": "to throng; to swarm"
         },
         {
          "id": "ML-G1-0371",
          "w": "senario",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582",
+         "en": "scenario"
         },
         {
          "id": "ML-G1-0372",
          "w": "beg galas",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582",
+         "en": "backpack"
         },
         {
          "id": "ML-G1-0373",
          "w": "terpencil",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582",
+         "en": "isolated; remote"
         },
         {
          "id": "ML-G1-0374",
          "w": "terdampar",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5582",
+         "en": "stranded"
         }
        ]
       },
@@ -2951,37 +3324,43 @@
          "id": "ML-G1-0375",
          "w": "seperti melepasakan batuk di tangga",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5670"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5670",
+         "en": "doing something half-heartedly"
         },
         {
          "id": "ML-G1-0376",
          "w": "mesra alam",
          "jenis": "frasa",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681",
+         "en": "environmentally friendly"
         },
         {
          "id": "ML-G1-0377",
          "w": "giat",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681",
+         "en": "actively"
         },
         {
          "id": "ML-G1-0378",
          "w": "ditujukan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681",
+         "en": "directed; aimed"
         },
         {
          "id": "ML-G1-0379",
          "w": "penularan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681",
+         "en": "spread (of disease)"
         },
         {
          "id": "ML-G1-0380",
          "w": "berdikari",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5681",
+         "en": "independent; self-reliant"
         }
        ]
       },
@@ -2994,19 +3373,22 @@
          "id": "ML-G1-0381",
          "w": "pelarian",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5840"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5840",
+         "en": "refugee"
         },
         {
          "id": "ML-G1-0382",
          "w": "sukarelawan",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5840"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5840",
+         "en": "volunteer"
         },
         {
          "id": "ML-G1-0383",
          "w": "sukarelawati",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5840"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5840",
+         "en": "female volunteer"
         },
         {
          "id": "ML-G1-0384",
@@ -3018,7 +3400,8 @@
          "id": "ML-G1-0385",
          "w": "kasa",
          "jenis": "kata",
-         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5840"
+         "sumber": "Panduan Guru JATi 3 Normal (Teknikal) 27122022, baris 5840",
+         "en": "gauze"
         }
        ]
       }
@@ -3063,19 +3446,22 @@
          "id": "ML-G1-0387",
          "w": "kecerdasan buatan",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 707"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 707",
+         "en": "artificial intelligence"
         },
         {
          "id": "ML-G1-0388",
          "w": "pembelajaran mesin",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 707"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 707",
+         "en": "machine learning"
         },
         {
          "id": "ML-G1-0389",
          "w": "kepintaran",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 707"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 707",
+         "en": "intelligence; cleverness"
         }
        ]
       },
@@ -3088,37 +3474,43 @@
          "id": "ML-G1-0390",
          "w": "fungsi",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763",
+         "en": "function"
         },
         {
          "id": "ML-G1-0391",
          "w": "automasi",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763",
+         "en": "automation"
         },
         {
          "id": "ML-G1-0392",
          "w": "penjadualan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763",
+         "en": "scheduling"
         },
         {
          "id": "ML-G1-0393",
          "w": "mengesan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763",
+         "en": "to detect; to track"
         },
         {
          "id": "ML-G1-0394",
          "w": "perkakasan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763",
+         "en": "hardware"
         },
         {
          "id": "ML-G1-0395",
          "w": "suapan langsung",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 763",
+         "en": "live feed"
         }
        ]
       },
@@ -3131,31 +3523,36 @@
          "id": "ML-G1-0396",
          "w": "hendak belajar berenang dapatkan itik, hendak belajar memanjat dapatkan tupai",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884",
+         "en": "to learn something well, learn from the experts"
         },
         {
          "id": "ML-G1-0397",
          "w": "seperti katak di bawah tempurung",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884",
+         "en": "narrow-minded, knowing little of the world"
         },
         {
          "id": "ML-G1-0398",
          "w": "sumbang",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884",
+         "en": "discordant; improper"
         },
         {
          "id": "ML-G1-0399",
          "w": "terkesan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884",
+         "en": "affected"
         },
         {
          "id": "ML-G1-0400",
          "w": "pengeluar",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 884",
+         "en": "producer; manufacturer"
         }
        ]
       },
@@ -3168,19 +3565,22 @@
          "id": "ML-G1-0401",
          "w": "paras",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1059"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1059",
+         "en": "level"
         },
         {
          "id": "ML-G1-0402",
          "w": "walhasil",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1059"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1059",
+         "en": "in the end; consequently"
         },
         {
          "id": "ML-G1-0403",
          "w": "istilah",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1059"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1059",
+         "en": "term"
         }
        ]
       }
@@ -3200,43 +3600,50 @@
          "id": "ML-G1-0404",
          "w": "moden",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554",
+         "en": "modern"
         },
         {
          "id": "ML-G1-0405",
          "w": "bersih",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554",
+         "en": "clean"
         },
         {
          "id": "ML-G1-0406",
          "w": "menghijau",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554",
+         "en": "to turn green; lush"
         },
         {
          "id": "ML-G1-0407",
          "w": "tinggi melangit",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554",
+         "en": "sky-high"
         },
         {
          "id": "ML-G1-0408",
          "w": "kehancuran",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554",
+         "en": "destruction"
         },
         {
          "id": "ML-G1-0409",
          "w": "runtuh",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554",
+         "en": "to collapse"
         },
         {
          "id": "ML-G1-0410",
          "w": "peperangan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1554",
+         "en": "war"
         }
        ]
       },
@@ -3249,25 +3656,29 @@
          "id": "ML-G1-0411",
          "w": "sekali air bah, sekali pasir berubah",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1601"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1601",
+         "en": "when leaders or times change, customs change too"
         },
         {
          "id": "ML-G1-0412",
          "w": "tangan mencencang, bahu memikul",
          "jenis": "peribahasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1601"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1601",
+         "en": "one must bear the consequences of one's actions"
         },
         {
          "id": "ML-G1-0413",
          "w": "bahtera",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1601"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1601",
+         "en": "ark; ship"
         },
         {
          "id": "ML-G1-0414",
          "w": "meredakan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1601"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1601",
+         "en": "to ease; to calm"
         }
        ]
       },
@@ -3286,13 +3697,15 @@
          "id": "ML-G1-0416",
          "w": "wajar",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1732"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1732",
+         "en": "reasonable; appropriate"
         },
         {
          "id": "ML-G1-0417",
          "w": "mercu tanda",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1732"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1732",
+         "en": "landmark"
         }
        ]
       },
@@ -3305,19 +3718,22 @@
          "id": "ML-G1-0418",
          "w": "pentadbiran",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1983"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1983",
+         "en": "administration"
         },
         {
          "id": "ML-G1-0419",
          "w": "bertindak",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1983"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1983",
+         "en": "to act"
         },
         {
          "id": "ML-G1-0420",
          "w": "tahanan",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1983"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 1983",
+         "en": "detention; detainee"
         }
        ]
       }
@@ -3337,25 +3753,29 @@
          "id": "ML-G1-0421",
          "w": "bertungkus lumus",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2405"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2405",
+         "en": "to toil hard"
         },
         {
          "id": "ML-G1-0422",
          "w": "bermastautin",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2405"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2405",
+         "en": "to reside"
         },
         {
          "id": "ML-G1-0423",
          "w": "bertanding",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2405"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2405",
+         "en": "to compete"
         },
         {
          "id": "ML-G1-0424",
          "w": "berkembang",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2405"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2405",
+         "en": "to develop; to grow"
         }
        ]
       },
@@ -3368,25 +3788,29 @@
          "id": "ML-G1-0425",
          "w": "kerap",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2479"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2479",
+         "en": "frequent"
         },
         {
          "id": "ML-G1-0426",
          "w": "jati diri",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2479"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2479",
+         "en": "sense of identity"
         },
         {
          "id": "ML-G1-0427",
          "w": "sejati",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2479"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2479",
+         "en": "true; genuine"
         },
         {
          "id": "ML-G1-0428",
          "w": "tulus",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2479"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2479",
+         "en": "sincere"
         }
        ]
       },
@@ -3399,19 +3823,22 @@
          "id": "ML-G1-0429",
          "w": "berbaloi",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2602"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2602",
+         "en": "worthwhile"
         },
         {
          "id": "ML-G1-0430",
          "w": "adat resam",
          "jenis": "frasa",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2602"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2602",
+         "en": "customs and traditions"
         },
         {
          "id": "ML-G1-0431",
          "w": "hantaran",
          "jenis": "kata",
-         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2602"
+         "sumber": "Panduan Guru NT JATi 4 Unit 1-3 OPAL, baris 2602",
+         "en": "post (social media)"
         }
        ]
       }

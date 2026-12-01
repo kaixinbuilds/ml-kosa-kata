@@ -32,7 +32,7 @@
           u.components.forEach(function (c) {
             c.words.forEach(function (w) {
               var e = {
-                id: w.id, w: w.w, jenis: w.jenis, sumber: w.sumber, key: norm(w.w),
+                id: w.id, w: w.w, en: w.en || "", jenis: w.jenis, sumber: w.sumber, key: norm(w.w),
                 course: course, level: lv, buku: u.buku, unit: u.unit, uidx: ui, tajuk: u.tajuk,
                 comp: c.component, hlm: c.hlm, mahir: c.mahir_bahasa
               };
@@ -81,7 +81,7 @@
     if (state.k.length && state.k.indexOf(e.course) < 0) return false;
     if (state.m.length && state.m.indexOf(e.level) < 0) return false;
     if (state.j && e.jenis !== state.j) return false;
-    if (withQuery && state.q && e.key.indexOf(norm(state.q)) < 0) return false;
+    if (withQuery && state.q && e.key.indexOf(norm(state.q)) < 0 && norm(e.en).indexOf(norm(state.q)) < 0) return false;
     return true;
   }
 
@@ -94,7 +94,7 @@
   /* ---------- hash ---------- */
   function readHash() {
     var h = location.hash.replace(/^#/, ""), parts = h.split("?"), v = parts[0];
-    state.view = ["unit", "indeks", "tentang"].indexOf(v) > -1 ? v : "unit";
+    state.view = ["unit", "indeks", "jadual", "tentang"].indexOf(v) > -1 ? v : "unit";
     var p = new URLSearchParams(parts[1] || "");
     state.k = (p.get("k") || "").split(",").filter(function (x) { return CMAP[x]; });
     state.m = (p.get("m") || "").split(",").map(Number).filter(function (x) { return x >= 1 && x <= 4; });
@@ -125,10 +125,11 @@
     document.querySelectorAll(".tabs a").forEach(function (a) {
       if (a.dataset.view === state.view) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
-    ["unit", "indeks", "tentang"].forEach(function (v) { $("view-" + v).hidden = v !== state.view; });
+    ["unit", "indeks", "jadual", "tentang"].forEach(function (v) { $("view-" + v).hidden = v !== state.view; });
     $("controls").hidden = state.view === "tentang";
     if (state.view === "unit") renderUnits();
     else if (state.view === "indeks") renderIndex();
+    else if (state.view === "jadual") renderTable();
     else renderAbout();
   }
 
@@ -211,6 +212,17 @@
     $("count").textContent = rows.length + " kata unik · U = unit, ? = unit tidak berlabel";
   }
 
+  /* ---------- BM-English table (1 Dec 2026): English glosses are AI drafts, to be checked by the ML team ---------- */
+  function renderTable() {
+    var list = entries.filter(function (e) { return passes(e, true); }), last = "", html = [];
+    list.forEach(function (e) {
+      var g = e.course + " · Menengah " + e.level + " · " + (e.unit === UNL ? "unit tidak dikenal pasti" : e.unit + (e.tajuk ? ": " + e.tajuk : ""));
+      if (g !== last) { last = g; html.push('<tr class="grp" style="--c:' + CMAP[e.course].c + '"><th colspan="3">' + esc(g) + "</th></tr>"); }
+      html.push('<tr><td class="o">' + esc(e.w) + '</td><td class="j">' + esc(e.jenis) + '</td><td class="e">' + (e.en ? esc(e.en) : '<span class="none">belum ada · not yet</span>') + "</td></tr>");
+    });
+    $("view-jadual").innerHTML = list.length ? '<p class="small muted">Terjemahan Inggeris ialah draf AI (1 Dis 2026) dan perlu disemak oleh guru BM. English glosses are AI drafts, to be checked by the ML team.</p><div class="tablewrap"><table class="vt"><thead><tr><th>Bahasa Melayu</th><th>Jenis</th><th>English</th></tr></thead><tbody>' + html.join("") + "</tbody></table></div>" : '<p class="empty">Tiada kata yang sepadan.</p>';
+  }
+
   function renderAbout() {
     var t = ['<table class="tot"><thead><tr><th>Kursus</th><th>Men 1</th><th>Men 2</th><th>Men 3</th><th>Men 4</th><th>Jumlah</th></tr></thead><tbody>'];
     COURSES.forEach(function (c) {
@@ -255,9 +267,9 @@
 
   /* ---------- CSV + print ---------- */
   $("csvBtn").addEventListener("click", function () {
-    var cols = ["id", "kata", "jenis", "kursus", "menengah", "buku", "unit", "tajuk_unit", "bahagian", "hlm_buku_teks", "mahir_bahasa", "sumber"];
+    var cols = ["id", "kata", "english_draft", "jenis", "kursus", "menengah", "buku", "unit", "tajuk_unit", "bahagian", "hlm_buku_teks", "mahir_bahasa", "sumber"];
     var rows = entries.filter(function (e) { return passes(e, true); }).map(function (e) {
-      return [e.id, e.w, e.jenis, e.course, e.level, e.buku, e.unit, e.tajuk || "", e.comp, e.hlm || "", e.mahir || "", e.sumber];
+      return [e.id, e.w, e.en, e.jenis, e.course, e.level, e.buku, e.unit, e.tajuk || "", e.comp, e.hlm || "", e.mahir || "", e.sumber];
     });
     var csv = "﻿" + [cols].concat(rows).map(function (r) {
       return r.map(function (v) { v = String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(",");

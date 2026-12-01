@@ -31,3 +31,7 @@ python3 tools/extract_cpdd.py "<.../CPDD Resources (2021 Syllabus) - Evergreen/_
 ```
 
 Static site, no build step, no student data. Preview locally with `python3 -m http.server`.
+
+## English drafts (1 Dec 2026)
+
+The BM–English view shows an English gloss for 2,639 of the 2,696 entries. These were machine-translated and are to be checked by the ML team; garbled or cut-off entries are left blank. They live in `tools/en_draft.json`; after rebuilding the data, run `python3 tools/apply_en.py`.

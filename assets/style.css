@@ -121,3 +121,14 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:13px}
   .unit:not([open]) > .comps{display:grid!important}
   .w{border-color:#ccc;background:none}
 }
+
+/* BM-English table (1 Dec 2026) */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--paper);margin:8px 0 18px}
+.vt{border-collapse:collapse;width:100%;font-size:14px}
+.vt th,.vt td{padding:6px 10px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+.vt thead th{border-top:0;background:var(--soft);font-size:12.5px}
+.vt td.o{font-weight:500}
+.vt td.j{color:var(--muted);font-size:12.5px;white-space:nowrap}
+.vt td.e{width:55%}
+.vt td.e .none{color:var(--muted);font-style:italic;font-size:12.5px}
+.vt tr.grp th{background:var(--soft);font-size:12.5px;border-left:4px solid var(--c)}
